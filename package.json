@@ -4,6 +4,7 @@
     "description": "Node wrapper for executing the code-markdown-ai-merge AutoIt script",
     "main": "index.js",
     "type": "module",
+    "icon": "icon.jpg",
     "engines": {
       "node": ">=20.0.0"
     },

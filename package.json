@@ -1,0 +1,21 @@
+{
+    "name": "code-markdown-ai-merger",
+    "version": "1.0.0",
+    "description": "Node wrapper for executing the code-markdown-ai-merge AutoIt script",
+    "main": "index.js",
+    "type": "module",
+    "engines": {
+      "node": ">=20.0.0"
+    },
+    "scripts": {
+      "merge": "node index.js"
+    },
+    "keywords": [
+      "autoit",
+      "workspace",
+      "template"
+    ],
+    "author": "",
+    "license": "ISC"
+  }
+  

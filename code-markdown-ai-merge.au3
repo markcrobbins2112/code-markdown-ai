@@ -26,13 +26,18 @@ EndIf
 Local $aSrcDirs[2] = [$sBaseSrcDir, $sBaseSrcDir & "\AIMD"]
 Local $aDstDirs[2] = [$sWorkingDir, $sWorkingDir & "\AIMD"]
 Local $sCollisionList = ""
+Local $iCopiedCount = 0
+Local $iSkippedCount = 0
 
-; 3. First Pass: Check all source files for collisions across target folders
+; 3. Perform file-by-file copy and note collisions inline
 For $i = 0 To 1
     Local $sCurrentSrc = $aSrcDirs[$i]
     Local $sCurrentDst = $aDstDirs[$i]
     
     If FileExists($sCurrentSrc) Then
+        ; Ensure target directory structure exists before inspecting files
+        If Not FileExists($sCurrentDst) Then DirCreate($sCurrentDst)
+        
         Local $hSearch = FileFindFirstFile($sCurrentSrc & "\*.*")
         If $hSearch <> -1 Then
             While 1
@@ -42,9 +47,19 @@ For $i = 0 To 1
                 ; Skip directories, verify files only
                 If StringInStr(FileGetAttrib($sCurrentSrc & "\" & $sFile), "D") Then ContinueLoop
                 
-                ; If file exists at destination, flag as collision mapping
-                If FileExists($sCurrentDst & "\" & $sFile) Then
-                    $sCollisionList &= $sCurrentDst & "\" & $sFile & @CRLF
+                Local $sFullSrcPath = $sCurrentSrc & "\" & $sFile
+                Local $sFullDstPath = $sCurrentDst & "\" & $sFile
+                
+                ; Check for collision inline
+                If FileExists($sFullDstPath) Then
+                    ; Note the collision, do NOT copy, proceed to next file
+                    $sCollisionList &= $sFullDstPath & @CRLF
+                    $iSkippedCount += 1
+                Else
+                    ; Safe to copy since destination is clear
+                    If FileCopy($sFullSrcPath, $sFullDstPath, $FC_NOOVERWRITE) Then
+                        $iCopiedCount += 1
+                    EndIf
                 EndIf
             WEnd
             FileClose($hSearch)
@@ -52,28 +67,17 @@ For $i = 0 To 1
     EndIf
 Next
 
-; 4. Intercept process loop if collisions are discovered
+; 4. Final summary notification report
 If $sCollisionList <> "" Then
     ClipPut(StringTrimRight($sCollisionList, 2)) ; Strip trailing CRLF and drop to Clipboard
-    MsgBox($MB_ICONWARNING, "Collisions Detected", _
-        "Merge stopped! File collisions were detected in the target workspace." & @CRLF & @CRLF & _
-        "The list of conflicting files has been copied to your clipboard." & @CRLF & _
-        "No files have been modified or overwritten.")
+    MsgBox($MB_ICONWARNING, "Process Finished with Skipped Files", _
+        "Copy completed with skipped items!" & @CRLF & @CRLF & _
+        "Successfully Copied: " & $iCopiedCount & " files." & @CRLF & _
+        "Skipped (Already Existed): " & $iSkippedCount & " files." & @CRLF & @CRLF & _
+        "The list of skipped conflicting files has been copied to your clipboard.")
     Exit 3
+Else
+    MsgBox($MB_ICONINFORMATION, "Success", "All " & $iCopiedCount & " files copied successfully with zero collisions.")
 EndIf
-
-; 5. Second Pass: Perform safe copy operations since no collisions exist
-For $i = 0 To 1
-    Local $sCurrentSrc = $aSrcDirs[$i]
-    Local $sCurrentDst = $aDstDirs[$i]
-    
-    If FileExists($sCurrentSrc) Then
-        ; Ensure target AIMD folder path exists before pushing files into it
-        If Not FileExists($sCurrentDst) Then DirCreate($sCurrentDst)
-        
-        ; Copy command: FC_NOOVERWRITE (8) ensures data safety
-        FileCopy($sCurrentSrc & "\*.*", $sCurrentDst & "\*.*", $FC_NOOVERWRITE)
-    EndIf
-Next
 
 Exit 0

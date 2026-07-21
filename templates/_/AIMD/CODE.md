@@ -1,6 +1,10 @@
+---
+title: CODE
+---
+
 <!-- # TEMPLATE: CODE.template.md -->
 <!-- 
-# INSTRUCTIONS FOR THE HUMAN DEVELOPER:
+# CODE
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
@@ -10,6 +14,7 @@
 -->
 
 <!-- markdownlint-disable MD013 -->
+
 # CODE
 
 ## 📑 AI Primary Files
@@ -45,6 +50,18 @@
 [[#^toc-markdown|TOC]]
 - Use dashes (`-`) instead of asterisks (`*`) for Bullet list items.
 - Maintain UPPERCASE.md documents cleanly with alphabetical features lists, updated logs, and checked backlogs.
+- in Testing.md if you have a command to test, example:
+  - shard.formatRegionsOfFile
+- do not use formatting like
+  - `shard.formatRegionsOfFile`
+- use
+  - [shard.formatRegionsOfFile](aip://copy/shard.formatRegionsOfFile)
+- in Testing.md and elsewhere if you have a file reference, example:
+  - /test.jsonc
+- do not use formatting like
+  - `/test.jsonc`
+- use
+- [../test.jsonc](../test.jsonc)
 
 ## ✒️ Formatting & Syntax Style
 [[#^toc-syntax|TOC]]

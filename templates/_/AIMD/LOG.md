@@ -1,6 +1,10 @@
+---
+title: LOG
+---
+
 <!-- # TEMPLATE: LOG.template.md -->
 <!-- 
-# INSTRUCTIONS FOR THE HUMAN DEVELOPER:
+# LOG
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
@@ -12,6 +16,7 @@
 -->
 
 <!-- markdownlint-disable MD013 -->
+
 # LOG
 
 ## 📑 AI Primary Files
@@ -72,6 +77,10 @@
   #### 🔸 Affected Files
   - `{{/path/to/modified_file_1.ext}}`
   - `{{/path/to/modified_file_2.ext}}`
+
+  #### 🤖 Next Steps, Concerns and Suggestions
+  - {{Action Item 1}}: {{Detailed summary}}
+  - {{Action Item 2}}: {{Detailed summary}}
 -->
 
 ### 📅 [2026-06-23T21:06:00Z]

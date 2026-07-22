@@ -71,6 +71,16 @@ title: CODE
   - Indent sub-headers by exactly 2 spaces per nesting level (e.g., `  - [Sub Heading](#a-subheading)...` for `### Sub Heading`).
 - **No Leftover/Redundant Anchors**:
   Always ensure there is only a single `<!-- TOC location -->` marker block and eliminate legacy forms like `[TOC](#table-of-contents)`.
+- **Unique Heading IDs (Serialization to prevent MD024 violations)**:
+  Duplicate heading content is strictly prohibited. To prevent collisions, duplicate headings must be programmatically or manually serialized:
+  - **Log Entry Subheadings**: Subheadings of log entries (e.g., `🎯 Primary Goals & Requirements`, `🛠️ Completed Changes in this Session`, `🔸 Affected Files` occurring under a log entry parent header like `### 📅 [YYYY-MM-DDTHH:MM:SSZ]`) must have the log entry's sanitized timestamp appended directly to their anchor IDs (e.g., `<a id="a-primarygoalsrequirements20260722t071100z"></a>[TOC](#toc-primarygoalsrequirements20260722t071100z)`).
+  - **Other Duplicate Headings**: All other duplicate headings in a file must be made unique by appending an incremental index suffix starting with `-1` (e.g., `a-settings`, `a-settings-1`, `a-settings-2`).
+- **Standard Heading Increments (MD001 & MD002)**: Headings must start with a level 1 title (`# TITLE`) and increment sequentially by exactly one level at a time (e.g., never jump directly from `#` to `###`).
+- **No Bare URL Links (MD034)**: Never print raw URLs directly in paragraph text. Always wrap raw URLs in angle brackets (e.g., `<https://example.com>`) or form standard markdown links (e.g., `[Example](https://example.com)`).
+- **Inline HTML Tag Limitations (MD033)**: Limit inline HTML elements to explicitly permitted tags (e.g., `<a>`, `<br>`, `<details>`, `<div>`, `<summary>`, `<span>`, `<img>`, etc.). Disallowed inline elements must not be used.
+- **Spaces Surrounding List Items (MD030)**: Ensure there is exactly one space after a list bullet marker (`-`) or order number.
+- **Horizontal Rule Consistency (MD035)**: Always use a consistent character and spacing format for horizontal dividers (e.g., `---`).
+- **No Trailing Spaces (MD009)**: Do not leave trailing whitespaces at the end of lines, unless explicitly using 2 spaces to declare a hard break.
 - **Code Block Fences inside Details**:
   Fenced code blocks inside `<details>` elements must specify a language identifier and be surrounded by blank lines:
   ```markdown

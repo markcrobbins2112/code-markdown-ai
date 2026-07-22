@@ -44,56 +44,21 @@ title: LOG
   - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
   - [💾 Commit Message](#a-commitmessage) <a id="toc-commitmessage"></a> ^toc-commitmessage
   - [📝 Log Entries](#a-logentries) <a id="toc-logentries"></a> ^toc-logentries
+    - [📅 [2026-07-22T07:45:00Z]](#a-20260722t074500z) <a id="toc-20260722t074500z"></a> ^toc-20260722t074500z
+      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements20260722t074500z) <a id="toc-primarygoalsrequirements20260722t074500z"></a> ^toc-primarygoalsrequirements20260722t074500z
+      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession20260722t074500z) <a id="toc-completedchangesinthissession20260722t074500z"></a> ^toc-completedchangesinthissession20260722t074500z
+      - [🔸 Affected Files](#a-affectedfiles20260722t074500z) <a id="toc-affectedfiles20260722t074500z"></a> ^toc-affectedfiles20260722t074500z
     - [📅 [2026-07-22T07:11:00Z]](#a-20260722t071100z) <a id="toc-20260722t071100z"></a> ^toc-20260722t071100z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
-      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
+      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements20260722t071100z) <a id="toc-primarygoalsrequirements20260722t071100z"></a> ^toc-primarygoalsrequirements20260722t071100z
+      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession20260722t071100z) <a id="toc-completedchangesinthissession20260722t071100z"></a> ^toc-completedchangesinthissession20260722t071100z
+      - [🔸 Affected Files](#a-affectedfiles20260722t071100z) <a id="toc-affectedfiles20260722t071100z"></a> ^toc-affectedfiles20260722t071100z
     - [📅 [2026-06-23T21:06:00Z]](#a-20260623t210600z) <a id="toc-20260623t210600z"></a> ^toc-20260623t210600z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
-      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
+      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements20260623t210600z) <a id="toc-primarygoalsrequirements20260623t210600z"></a> ^toc-primarygoalsrequirements20260623t210600z
+      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession20260623t210600z) <a id="toc-completedchangesinthissession20260623t210600z"></a> ^toc-completedchangesinthissession20260623t210600z
+      - [🔸 Affected Files](#a-affectedfiles20260623t210600z) <a id="toc-affectedfiles20260623t210600z"></a> ^toc-affectedfiles20260623t210600z
   - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
     - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- TOC location -->
-## 🔍 Table of Contents
-<!-- Maintained by script -->
-- [LOG](#a-log) <a id="toc-log"></a> ^toc-log
-  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
-  - [💾 Commit Message](#a-commitmessage) <a id="toc-commitmessage"></a> ^toc-commitmessage
-  - [📝 Log Entries](#a-logentries) <a id="toc-logentries"></a> ^toc-logentries
-    - [📅 [2026-07-22T07:11:00Z]](#a-20260722t071100z) <a id="toc-20260722t071100z"></a> ^toc-20260722t071100z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
-      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
-    - [📅 [2026-06-23T21:06:00Z]](#a-20260623t210600z) <a id="toc-20260623t210600z"></a> ^toc-20260623t210600z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
-      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
-  - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
-    - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
-  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- Maintained by script -->
-<!-- TOC location -->
-## 🔍 Table of Contents
-<!-- Maintained by script -->
-- [LOG](#a-log) <a id="toc-log"></a> ^toc-log
-  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
-  - [💾 Commit Message](#a-commitmessage) <a id="toc-commitmessage"></a> ^toc-commitmessage
-  - [📝 Log Entries](#a-logentries) <a id="toc-logentries"></a> ^toc-logentries
-    - [📅 [2026-07-22T07:11:00Z]](#a-20260722t071100z) <a id="toc-20260722t071100z"></a> ^toc-20260722t071100z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
-      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
-    - [📅 [2026-06-23T21:06:00Z]](#a-20260623t210600z) <a id="toc-20260623t210600z"></a> ^toc-20260623t210600z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
-      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
-  - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
-    - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
-  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- Maintained by script -->
-<!-- Maintained by script -->
 <!--
   INSTRUCTION FOR THE AI:
   Always maintain a clean, copyable commit message here summarizing the work from the active turn.
@@ -134,23 +99,47 @@ docs: compile markdown templates and active files with anchor ID and TOC format
   - `{{/path/to/modified_file_2.ext}}`
 -->
 
+### 📅 [2026-07-22T07:45:00Z]
+<a id="a-20260722t074500z"></a>[TOC](#toc-20260722t074500z)
+#### 🎯 Primary Goals & Requirements
+<a id="a-primarygoalsrequirements20260722t074500z"></a>[TOC](#toc-primarygoalsrequirements20260722t074500z)
+- Fix Table of Contents block duplication bug where redundant sections and markers were being duplicated on consecutive builds.
+- Document the comprehensive list of markdownlint and duplicate-ID serialization rules inside `CODE.md` and templates `CODE.md`.
+
+#### 🛠️ Completed Changes in this Session
+<a id="a-completedchangesinthissession20260722t074500z"></a>[TOC](#toc-completedchangesinthissession20260722t074500z)
+- Refactored `/xmp/md-toc.js` comment-parsing logic to ensure single-line comments are not incorrectly treated as markers of multi-line comment blocks.
+- Solved the duplicated Table of Contents issue, fully collapsing and consolidating redundant TOC blocks to exactly one compliant section per file.
+- Documented detailed rules for heading increments, link formats, list spacing, and unique heading serialization (preventing MD024 linter collisions) in both active `/AIMD/CODE.md` and template `/templates/_/AIMD/CODE.md`.
+- Statically recompiled all templates and workspace markdown files, successfully generating clean, unified tables of contents.
+
+#### 🔸 Affected Files
+<a id="a-affectedfiles20260722t074500z"></a>[TOC](#toc-affectedfiles20260722t074500z)
+- `/xmp/md-toc.js`
+- `/AIMD/CODE.md`
+- `/templates/_/AIMD/CODE.md`
+- `/AIMD/TASKS.md`
+- `/templates/_/AIMD/TASKS.md`
+- `/AIMD/LOG.md`
+- `/templates/_/AIMD/LOG.md`
+
 ### 📅 [2026-07-22T07:11:00Z]
 <a id="a-20260722t071100z"></a>[TOC](#toc-20260722t071100z)
 #### 🎯 Primary Goals & Requirements
-<a id="a-primarygoalsrequirements"></a>[TOC](#toc-primarygoalsrequirements)
+<a id="a-primarygoalsrequirements20260722t071100z"></a>[TOC](#toc-primarygoalsrequirements20260722t071100z)
 - Statically compile and format all markdown templates and active workspace files.
 - Align anchor IDs with the prefix format 'a-' and 'toc-' matching the structure defined in `/xmp/SPEC.md` and `/xmp/md-toc.js`.
 - Log the executed changes and details in `TASKS.md` and `LOG.md`.
 
 #### 🛠️ Completed Changes in this Session
-<a id="a-completedchangesinthissession"></a>[TOC](#toc-completedchangesinthissession)
+<a id="a-completedchangesinthissession20260722t071100z"></a>[TOC](#toc-completedchangesinthissession20260722t071100z)
 - Executed the `md-toc.js` automated Table of Contents compilation script on all templates and active workspace markdown files.
 - Generated anchor IDs prefixed with `a-` on headers (e.g., `<a id="a-slug"></a>[TOC](#toc-slug)`).
 - Compiled Table of Contents sections with anchors prefixed with `toc-` and block IDs (e.g., `- [Name](#a-slug) <a id="toc-slug"></a> ^toc-slug`).
 - Reverted server modifications back to standard boilerplate server behavior, moving the compilation to static build-time/development commands.
 
 #### 🔸 Affected Files
-<a id="a-affectedfiles"></a>[TOC](#toc-affectedfiles)
+<a id="a-affectedfiles20260722t071100z"></a>[TOC](#toc-affectedfiles20260722t071100z)
 - `/templates/_/AGENTS.md`
 - `/templates/_/README.md`
 - `/templates/_/AIMD/ARCHIVE.md`
@@ -183,15 +172,15 @@ docs: compile markdown templates and active files with anchor ID and TOC format
 ### 📅 [2026-06-23T21:06:00Z]
 <a id="a-20260623t210600z"></a>[TOC](#toc-20260623t210600z)
 #### 🎯 Primary Goals & Requirements
-<a id="a-primarygoalsrequirements"></a>[TOC](#toc-primarygoalsrequirements)
+<a id="a-primarygoalsrequirements20260623t210600z"></a>[TOC](#toc-primarygoalsrequirements20260623t210600z)
 - Baseline initialization of the standard development environment layout framework.
 
 #### 🛠️ Completed Changes in this Session
-<a id="a-completedchangesinthissession"></a>[TOC](#toc-completedchangesinthissession)
+<a id="a-completedchangesinthissession20260623t210600z"></a>[TOC](#toc-completedchangesinthissession20260623t210600z)
 - Implemented core feature structures and verified multi-environment cross-linking pathways.
 
 #### 🔸 Affected Files
-<a id="a-affectedfiles"></a>[TOC](#toc-affectedfiles)
+<a id="a-affectedfiles20260623t210600z"></a>[TOC](#toc-affectedfiles20260623t210600z)
 - `/README.md`
 
 ---

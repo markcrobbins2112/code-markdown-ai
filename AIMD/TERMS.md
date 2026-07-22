@@ -3,13 +3,13 @@ title: TERMS
 ---
 
 <!-- # TEMPLATE: TERMS.template.md -->
-<!-- 
+<!--
 # TERMS
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real project terms, definitions, and acronym boundaries.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
-# Use this document to resolve semantic naming conventions, acronyms, and systemic definitions. 
+# Use this document to resolve semantic naming conventions, acronyms, and systemic definitions.
 # When generating code comments, documentation, or logs, always use these exact terms to describe structural components.
 -->
 
@@ -45,29 +45,6 @@ title: TERMS
     - [{{Term / e.g., Parameter1}}](#a-termegparameter1) <a id="toc-termegparameter1"></a> ^toc-termegparameter1
   - [🗂️ System Acronym Quick-Reference](#a-systemacronymquickreference) <a id="toc-systemacronymquickreference"></a> ^toc-systemacronymquickreference
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- TOC location -->
-## 🔍 Table of Contents
-<!-- Maintained by script -->
-- [TERMS](#a-terms) <a id="toc-terms"></a> ^toc-terms
-  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
-  - [🔤 Core Glossary A-Z](#a-coreglossaryaz) <a id="toc-coreglossaryaz"></a> ^toc-coreglossaryaz
-    - [{{Term / e.g., Junction Link}}](#a-termegjunctionlink) <a id="toc-termegjunctionlink"></a> ^toc-termegjunctionlink
-    - [{{Term / e.g., Parameter1}}](#a-termegparameter1) <a id="toc-termegparameter1"></a> ^toc-termegparameter1
-  - [🗂️ System Acronym Quick-Reference](#a-systemacronymquickreference) <a id="toc-systemacronymquickreference"></a> ^toc-systemacronymquickreference
-  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- Maintained by script -->
-<!-- TOC location -->
-## 🔍 Table of Contents
-<!-- Maintained by script -->
-- [TERMS](#a-terms) <a id="toc-terms"></a> ^toc-terms
-  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
-  - [🔤 Core Glossary A-Z](#a-coreglossaryaz) <a id="toc-coreglossaryaz"></a> ^toc-coreglossaryaz
-    - [{{Term / e.g., Junction Link}}](#a-termegjunctionlink) <a id="toc-termegjunctionlink"></a> ^toc-termegjunctionlink
-    - [{{Term / e.g., Parameter1}}](#a-termegparameter1) <a id="toc-termegparameter1"></a> ^toc-termegparameter1
-  - [🗂️ System Acronym Quick-Reference](#a-systemacronymquickreference) <a id="toc-systemacronymquickreference"></a> ^toc-systemacronymquickreference
-  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- Maintained by script -->
-<!-- Maintained by script -->
 ## 🔤 Core Glossary A-Z
 <a id="a-coreglossaryaz"></a>[TOC](#toc-coreglossaryaz)
 

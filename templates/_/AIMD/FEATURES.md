@@ -49,35 +49,6 @@ title: FEATURES
     - [{{Feature Title}}](#a-featuretitle) <a id="toc-featuretitle"></a> ^toc-featuretitle
   - [📉 Deprecated / Removed Features](#a-deprecatedremovedfeatures) <a id="toc-deprecatedremovedfeatures"></a> ^toc-deprecatedremovedfeatures
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- TOC location -->
-## 🔍 Table of Contents
-<!-- Maintained by script -->
-- [FEATURES](#a-features) <a id="toc-features"></a> ^toc-features
-  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
-  - [📦 Feature Groups](#a-featuregroups) <a id="toc-featuregroups"></a> ^toc-featuregroups
-    - [<a id="z1"></a>{{Icon}} 1. {{Group Title / e.g., Automated Layout Management}}](#a-aidz1aicon1grouptitleegautomatedlayoutmanagement) <a id="toc-aidz1aicon1grouptitleegautomatedlayoutmanagement"></a> ^toc-aidz1aicon1grouptitleegautomatedlayoutmanagement
-    - [<a id="z2"></a>{{Icon}} 2. {{Group Title}}](#a-aidz2aicon2grouptitle) <a id="toc-aidz2aicon2grouptitle"></a> ^toc-aidz2aicon2grouptitle
-  - [🗄️ All Features](#a-allfeatures) <a id="toc-allfeatures"></a> ^toc-allfeatures
-    - [{{Feature Title / e.g., Context Execution Targeting}}](#a-featuretitleegcontextexecutiontargeting) <a id="toc-featuretitleegcontextexecutiontargeting"></a> ^toc-featuretitleegcontextexecutiontargeting
-    - [{{Feature Title}}](#a-featuretitle) <a id="toc-featuretitle"></a> ^toc-featuretitle
-  - [📉 Deprecated / Removed Features](#a-deprecatedremovedfeatures) <a id="toc-deprecatedremovedfeatures"></a> ^toc-deprecatedremovedfeatures
-  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- Maintained by script -->
-<!-- TOC location -->
-## 🔍 Table of Contents
-<!-- Maintained by script -->
-- [FEATURES](#a-features) <a id="toc-features"></a> ^toc-features
-  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
-  - [📦 Feature Groups](#a-featuregroups) <a id="toc-featuregroups"></a> ^toc-featuregroups
-    - [<a id="z1"></a>{{Icon}} 1. {{Group Title / e.g., Automated Layout Management}}](#a-aidz1aicon1grouptitleegautomatedlayoutmanagement) <a id="toc-aidz1aicon1grouptitleegautomatedlayoutmanagement"></a> ^toc-aidz1aicon1grouptitleegautomatedlayoutmanagement
-    - [<a id="z2"></a>{{Icon}} 2. {{Group Title}}](#a-aidz2aicon2grouptitle) <a id="toc-aidz2aicon2grouptitle"></a> ^toc-aidz2aicon2grouptitle
-  - [🗄️ All Features](#a-allfeatures) <a id="toc-allfeatures"></a> ^toc-allfeatures
-    - [{{Feature Title / e.g., Context Execution Targeting}}](#a-featuretitleegcontextexecutiontargeting) <a id="toc-featuretitleegcontextexecutiontargeting"></a> ^toc-featuretitleegcontextexecutiontargeting
-    - [{{Feature Title}}](#a-featuretitle) <a id="toc-featuretitle"></a> ^toc-featuretitle
-  - [📉 Deprecated / Removed Features](#a-deprecatedremovedfeatures) <a id="toc-deprecatedremovedfeatures"></a> ^toc-deprecatedremovedfeatures
-  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- Maintained by script -->
-<!-- Maintained by script -->
 Welcome to {{Specify Program Name}}! {{Provide a 2-3 sentence overview of what the tool accomplishes and how it improves operational workflows}}.
 
 ## 📦 Feature Groups

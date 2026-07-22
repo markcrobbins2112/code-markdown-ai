@@ -99,7 +99,7 @@ function compileMarkdownFile() {
             clean.push(pre[i]);
             continue;
         }
-        if (ln.includes("-->")) {
+        if (cleanupInsideComment && ln.includes("-->")) {
             cleanupInsideComment = false;
             clean.push(pre[i]);
             continue;
@@ -144,6 +144,9 @@ function compileMarkdownFile() {
     let insideComment = false;
     let insideCodeBlock = false;
 
+    let currentLogTimestamp = null;
+    let usedSlugs = new Set();
+
     for (let i = 0; i < clean.length; i++) {
         const cur = clean[i];
         const trimmed = cur.trim();
@@ -167,7 +170,7 @@ function compileMarkdownFile() {
             processed.push(cur);
             continue;
         }
-        if (trimmed.includes("-->")) {
+        if (insideComment && trimmed.includes("-->")) {
             insideComment = false;
             processed.push(cur);
             continue;
@@ -189,9 +192,38 @@ function compileMarkdownFile() {
                 continue;
             }
 
-            const slug = txt.toLowerCase().replace(/[^a-z0-9]/g, '');
-            meta.push({ level, txt, slug });
-            processed.push(cur, `<a id="a-${slug}"></a>[TOC](#toc-${slug})`);
+            // Extract log entry timestamp if it's a level 3 heading with [YYYY-MM-DD...]
+            if (level === 3) {
+                const tsMatch = txt.match(/\[([^\]]+)\]/);
+                if (tsMatch) {
+                    currentLogTimestamp = tsMatch[1].replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+                } else {
+                    currentLogTimestamp = null;
+                }
+            } else if (level < 3) {
+                currentLogTimestamp = null;
+            }
+
+            const baseSlug = txt.toLowerCase().replace(/[^a-z0-9]/g, '');
+            let slug = baseSlug;
+
+            if (level > 3 && currentLogTimestamp) {
+                slug = baseSlug + currentLogTimestamp;
+            }
+
+            // Ensure unique slugs via indexing suffix
+            let finalSlug = slug;
+            if (usedSlugs.has(finalSlug)) {
+                let index = 1;
+                while (usedSlugs.has(`${slug}-${index}`)) {
+                    index++;
+                }
+                finalSlug = `${slug}-${index}`;
+            }
+            usedSlugs.add(finalSlug);
+
+            meta.push({ level, txt, slug: finalSlug });
+            processed.push(cur, `<a id="a-${finalSlug}"></a>[TOC](#toc-${finalSlug})`);
         } else {
             processed.push(cur);
         }

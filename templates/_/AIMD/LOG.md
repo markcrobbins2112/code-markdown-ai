@@ -93,6 +93,10 @@ docs: compile markdown templates and active files with anchor ID and TOC format
   #### 🔸 Affected Files
   - `{{/path/to/modified_file_1.ext}}`
   - `{{/path/to/modified_file_2.ext}}`
+
+  #### 🤖 Next Steps, Concerns and Suggestions
+  - {{Action Item 1}}: {{Detailed summary}}
+  - {{Action Item 2}}: {{Detailed summary}}
 -->
 
 ### 📅 [2026-07-22T07:11:00Z]

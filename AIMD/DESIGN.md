@@ -46,6 +46,7 @@ title: DESIGN
   - [📂 Core File Structure Layout](#a-corefilestructurelayout) <a id="toc-corefilestructurelayout"></a> ^toc-corefilestructurelayout
   - [🚦 Design Principles & Guardrails](#a-designprinciplesguardrails) <a id="toc-designprinciplesguardrails"></a> ^toc-designprinciplesguardrails
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+---
 ## 🗺️ System Topology & Context Map
 <a id="a-systemtopologycontextmap"></a>[TOC](#toc-systemtopologycontextmap)
 - **Architecture Style:** {{Specify pattern, e.g., Modular Monolith, MVC, Layered Service Architecture}}

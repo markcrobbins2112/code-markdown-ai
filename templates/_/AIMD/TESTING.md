@@ -52,11 +52,8 @@ You can use this interactive test sheet directly with VS Code / Cursor to verify
   - [🕹️ 4. Layout, Rendering & States Loops](#a-4layoutrenderingstatesloops) <a id="toc-4layoutrenderingstatesloops"></a> ^toc-4layoutrenderingstatesloops
   - [🚀 5. Advanced Integrations, Backends & Performance Checks](#a-5advancedintegrationsbackendsperformancechecks) <a id="toc-5advancedintegrationsbackendsperformancechecks"></a> ^toc-5advancedintegrationsbackendsperformancechecks
   - [🗃️ QA Validation History (Sign-Off Log)](#a-qavalidationhistorysignofflog) <a id="toc-qavalidationhistorysignofflog"></a> ^toc-qavalidationhistorysignofflog
-    - [📅 [YYYY-MM-DD] - Build v{{X.X.X}}](#a-yyyymmddbuildvxxx) <a id="toc-yyyymmddbuildvxxx"></a> ^toc-yyyymmddbuildvxxx
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-
 ---
-
 ## 🔵 1. Setup & Environment Initializations
 <a id="a-1setupenvironmentinitializations"></a>[TOC](#toc-1setupenvironmentinitializations)
 

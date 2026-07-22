@@ -46,9 +46,7 @@ title: ARCHIVE
   - [💾 Legacy Code Snippets & Discarded Scripts](#a-legacycodesnippetsdiscardedscripts) <a id="toc-legacycodesnippetsdiscardedscripts"></a> ^toc-legacycodesnippetsdiscardedscripts
   - [📑 Obsolete Specifications & Scrapped Ideas](#a-obsoletespecificationsscrappedideas) <a id="toc-obsoletespecificationsscrappedideas"></a> ^toc-obsoletespecificationsscrappedideas
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-
 ---
-
 ## 🚪 Retired Features & Components
 <a id="a-retiredfeaturescomponents"></a>[TOC](#toc-retiredfeaturescomponents)
 

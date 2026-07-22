@@ -45,6 +45,7 @@ title: TERMS
     - [{{Term / e.g., Parameter1}}](#a-termegparameter1) <a id="toc-termegparameter1"></a> ^toc-termegparameter1
   - [🗂️ System Acronym Quick-Reference](#a-systemacronymquickreference) <a id="toc-systemacronymquickreference"></a> ^toc-systemacronymquickreference
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+---
 ## 🔤 Core Glossary A-Z
 <a id="a-coreglossaryaz"></a>[TOC](#toc-coreglossaryaz)
 

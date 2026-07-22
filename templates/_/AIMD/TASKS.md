@@ -54,13 +54,7 @@ title: TASKS
     - [🔗 Bindings](#a-bindings) <a id="toc-bindings"></a> ^toc-bindings
     - [📦 Features](#a-features) <a id="toc-features"></a> ^toc-features
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-
 ---
-
-<!--
-  INSTRUCTION: Detail direct feature and workflow requests from the user's chat stream.
-  State tasks explicitly and breakdown complex tasks into sub-bullets.
--->
 ## 💬 Incoming tasks from chat
 <a id="a-incomingtasksfromchat"></a>[TOC](#toc-incomingtasksfromchat)
 <!-- template: chat task

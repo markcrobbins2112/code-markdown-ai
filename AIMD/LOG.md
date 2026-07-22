@@ -59,12 +59,7 @@ title: LOG
   - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
     - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!--
-  INSTRUCTION FOR THE AI:
-  Always maintain a clean, copyable commit message here summarizing the work from the active turn.
-  This section must be emptied or updated as the user requests. Let the commit message strictly 
-  follow Conventional Commits styling (e.g., feat:, fix:, chore:, docs:, refactor:).
--->
+---
 ## 💾 Commit Message
 <a id="a-commitmessage"></a>[TOC](#toc-commitmessage)
 ```text

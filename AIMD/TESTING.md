@@ -49,10 +49,7 @@ title: TESTING
   - [🗃️ QA Validation History (Sign-Off Log)](#a-qavalidationhistorysignofflog) <a id="toc-qavalidationhistorysignofflog"></a> ^toc-qavalidationhistorysignofflog
     - [📅 [YYYY-MM-DD] - Build v{{X.X.X}}](#a-yyyymmddbuildvxxx) <a id="toc-yyyymmddbuildvxxx"></a> ^toc-yyyymmddbuildvxxx
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-You can use this interactive test sheet directly with VS Code / Cursor to verify that all systems in **{{Specify Program Name}}** are fully functional. Put your cursor on these checkbox lines, and mark them done!
-
 ---
-
 ## 🔵 1. Setup & Environment Initializations
 <a id="a-1setupenvironmentinitializations"></a>[TOC](#toc-1setupenvironmentinitializations)
 - [ ] {{Test Scenario/Module Title}}

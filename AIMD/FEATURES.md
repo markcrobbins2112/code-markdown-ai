@@ -42,25 +42,24 @@ title: FEATURES
 - [FEATURES](#a-features) <a id="toc-features"></a> ^toc-features
   - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
   - [📦 Feature Groups](#a-featuregroups) <a id="toc-featuregroups"></a> ^toc-featuregroups
-    - [<a id="z1"></a>{{Icon}} 1. {{Group Title / e.g., Automated Layout Management}}](#a-aidz1aicon1grouptitleegautomatedlayoutmanagement) <a id="toc-aidz1aicon1grouptitleegautomatedlayoutmanagement"></a> ^toc-aidz1aicon1grouptitleegautomatedlayoutmanagement
-    - [<a id="z2"></a>{{Icon}} 2. {{Group Title}}](#a-aidz2aicon2grouptitle) <a id="toc-aidz2aicon2grouptitle"></a> ^toc-aidz2aicon2grouptitle
+    - [{{Icon}} 1. {{Group Title / e.g., Automated Layout Management}}](#a-icon1grouptitleegautomatedlayoutmanagement) <a id="toc-icon1grouptitleegautomatedlayoutmanagement"></a> ^toc-icon1grouptitleegautomatedlayoutmanagement
+    - [{{Icon}} 2. {{Group Title}}](#a-icon2grouptitle) <a id="toc-icon2grouptitle"></a> ^toc-icon2grouptitle
   - [🗄️ All Features](#a-allfeatures) <a id="toc-allfeatures"></a> ^toc-allfeatures
     - [{{Feature Title / e.g., Context Execution Targeting}}](#a-featuretitleegcontextexecutiontargeting) <a id="toc-featuretitleegcontextexecutiontargeting"></a> ^toc-featuretitleegcontextexecutiontargeting
     - [{{Feature Title}}](#a-featuretitle) <a id="toc-featuretitle"></a> ^toc-featuretitle
   - [📉 Deprecated / Removed Features](#a-deprecatedremovedfeatures) <a id="toc-deprecatedremovedfeatures"></a> ^toc-deprecatedremovedfeatures
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-Welcome to {{Specify Program Name}}! {{Provide a 2-3 sentence overview of what the tool accomplishes and how it improves operational workflows}}.
-
+---
 ## 📦 Feature Groups
 <a id="a-featuregroups"></a>[TOC](#toc-featuregroups)
 
 ### <a id="z1"></a>{{Icon}} 1. {{Group Title / e.g., Automated Layout Management}}
-<a id="a-aidz1aicon1grouptitleegautomatedlayoutmanagement"></a>[TOC](#toc-aidz1aicon1grouptitleegautomatedlayoutmanagement)
+<a id="a-icon1grouptitleegautomatedlayoutmanagement"></a>[TOC](#toc-icon1grouptitleegautomatedlayoutmanagement)
 {{Provide a clear paragraph outlining what this specific tier of functional features isolates, coordinates, and achieves}}
 - **[{{Feature Title}}](#[Feature-Title-Hyphenated-Link])** - {{Concise 1-sentence executive summary description of the capabilities}}
 
 ### <a id="z2"></a>{{Icon}} 2. {{Group Title}}
-<a id="a-aidz2aicon2grouptitle"></a>[TOC](#toc-aidz2aicon2grouptitle)
+<a id="a-icon2grouptitle"></a>[TOC](#toc-icon2grouptitle)
 {{Group paragraph description}}
 - **[{{Feature Title}}](#[Feature-Title-Hyphenated-Link])** - {{Concise 1-sentence description}}
 

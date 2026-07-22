@@ -54,10 +54,7 @@ title: MANUAL
       - [🚨 Symptom: "The environment variable '{{CORE_ROOT}}' is not defined."](#a-symptomtheenvironmentvariablecorerootisnotdefined) <a id="toc-symptomtheenvironmentvariablecorerootisnotdefined"></a> ^toc-symptomtheenvironmentvariablecorerootisnotdefined
       - [🚨 Symptom: Changes apply to files, but the visual interface does not update.](#a-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate) <a id="toc-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate"></a> ^toc-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-This guide describes the structural architecture, module layout, internal algorithms, optimization behaviors, and technical specifications of the **{{Specify Application Name}}** codebase.
-
 ---
-
 ## 📥 Installation & Initial Deployment
 <a id="a-installationinitialdeployment"></a>[TOC](#toc-installationinitialdeployment)
 

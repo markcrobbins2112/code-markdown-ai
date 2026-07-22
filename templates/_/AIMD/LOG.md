@@ -44,27 +44,8 @@ title: LOG
   - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
   - [💾 Commit Message](#a-commitmessage) <a id="toc-commitmessage"></a> ^toc-commitmessage
   - [📝 Log Entries](#a-logentries) <a id="toc-logentries"></a> ^toc-logentries
-    - [📅 [2026-07-22T07:45:00Z]](#a-20260722t074500z) <a id="toc-20260722t074500z"></a> ^toc-20260722t074500z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements20260722t074500z) <a id="toc-primarygoalsrequirements20260722t074500z"></a> ^toc-primarygoalsrequirements20260722t074500z
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession20260722t074500z) <a id="toc-completedchangesinthissession20260722t074500z"></a> ^toc-completedchangesinthissession20260722t074500z
-      - [🔸 Affected Files](#a-affectedfiles20260722t074500z) <a id="toc-affectedfiles20260722t074500z"></a> ^toc-affectedfiles20260722t074500z
-    - [📅 [2026-07-22T07:11:00Z]](#a-20260722t071100z) <a id="toc-20260722t071100z"></a> ^toc-20260722t071100z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements20260722t071100z) <a id="toc-primarygoalsrequirements20260722t071100z"></a> ^toc-primarygoalsrequirements20260722t071100z
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession20260722t071100z) <a id="toc-completedchangesinthissession20260722t071100z"></a> ^toc-completedchangesinthissession20260722t071100z
-      - [🔸 Affected Files](#a-affectedfiles20260722t071100z) <a id="toc-affectedfiles20260722t071100z"></a> ^toc-affectedfiles20260722t071100z
-    - [📅 [2026-06-23T21:06:00Z]](#a-20260623t210600z) <a id="toc-20260623t210600z"></a> ^toc-20260623t210600z
-      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements20260623t210600z) <a id="toc-primarygoalsrequirements20260623t210600z"></a> ^toc-primarygoalsrequirements20260623t210600z
-      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession20260623t210600z) <a id="toc-completedchangesinthissession20260623t210600z"></a> ^toc-completedchangesinthissession20260623t210600z
-      - [🔸 Affected Files](#a-affectedfiles20260623t210600z) <a id="toc-affectedfiles20260623t210600z"></a> ^toc-affectedfiles20260623t210600z
-  - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
-    - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!--
-  INSTRUCTION FOR THE AI:
-  Always maintain a clean, copyable commit message here summarizing the work from the active turn.
-  This section must be emptied or updated as the user requests. Let the commit message strictly
-  follow Conventional Commits styling (e.g., feat:, fix:, chore:, docs:, refactor:).
--->
+---
 ## 💾 Commit Message
 <a id="a-commitmessage"></a>[TOC](#toc-commitmessage)
 ```text

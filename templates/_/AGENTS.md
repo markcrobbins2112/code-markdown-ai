@@ -56,10 +56,7 @@ title: AGENTS
   - [📦 Build](#a-build) <a id="toc-build"></a> ^toc-build
   - [🎨 Code Styling and Preferences](#a-codestylingandpreferences) <a id="toc-codestylingandpreferences"></a> ^toc-codestylingandpreferences
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- 
-  INSTRUCTION: Specify the core objective / purpose of the application.
-  Provide a concise 1-2 sentence description of what system is being built.
--->
+---
 ## 💻 Application
 <a id="a-application"></a>[TOC](#toc-application)
 - {{Describe the core application/extension being built here, e.g., "A background utility extension to streamline cross-platform environment handoffs and directory mapping workflows."}}

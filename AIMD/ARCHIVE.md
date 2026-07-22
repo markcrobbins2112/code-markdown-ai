@@ -47,6 +47,7 @@ title: ARCHIVE
   - [📑 Obsolete Specifications & Scrapped Ideas](#a-obsoletespecificationsscrappedideas) <a id="toc-obsoletespecificationsscrappedideas"></a> ^toc-obsoletespecificationsscrappedideas
     - [💡 {{Scrapped Concept / e.g., Auto-Generating Symbolic Links Instead of Junctions}}](#a-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions) <a id="toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions"></a> ^toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+---
 ## 🚪 Retired Features & Components
 <a id="a-retiredfeaturescomponents"></a>[TOC](#toc-retiredfeaturescomponents)
 

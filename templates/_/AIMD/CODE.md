@@ -49,7 +49,6 @@ title: CODE
   - [📂 Regions Division Style](#a-regionsdivisionstyle) <a id="toc-regionsdivisionstyle"></a> ^toc-regionsdivisionstyle
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
 ---
-
 ## 🛠️ Implementation Guidelines
 <a id="a-implementationguidelines"></a>[TOC](#toc-implementationguidelines)
 - **Encoding Safety**: Preserve UTF-8 signatures. Ensure icons, characters, emojis, and unicode symbols are written cleanly without corruption (mojibake).
@@ -106,18 +105,15 @@ title: CODE
 
   </details>
   ```
-- in Testing.md if you have a command to test, example:
-  - shard.formatRegionsOfFile
-- do not use formatting like
-  - `shard.formatRegionsOfFile`
-- use
-  - [shard.formatRegionsOfFile](aip://copy/shard.formatRegionsOfFile)
-- in Testing.md and elsewhere if you have a file reference, example:
-  - /test.jsonc
-- do not use formatting like
-  - `/test.jsonc`
-- use
-- [../test.jsonc](../test.jsonc)
+- **Testing Command References**:
+  In `TESTING.md` (and elsewhere), if you reference a command to test (e.g., `shard.formatRegionsOfFile`), do NOT use standard backtick code formatting (e.g., `` `shard.formatRegionsOfFile` ``). Instead, format it as an absolute tool copy link:
+  `[shard.formatRegionsOfFile](aip://copy/shard.formatRegionsOfFile)`.
+- **Testing File References**:
+  In `TESTING.md` (and elsewhere), if you reference a file (e.g., `/test.jsonc`), do NOT use standard backtick code formatting (e.g., `` `/test.jsonc` ``). Instead, format it as a standard markdown link relative to the folder (e.g., `[../test.jsonc](../test.jsonc)`).
+- **Comment-Based Templates Guideline**:
+  - **File-Level Template Designation**: Each file managed by a template must declare its upstream template link at the top using `<!-- # TEMPLATE: Filename.template.md -->`. This indicates the file is governed by structured standards and can be synchronized.
+  - **Inline Block Templates**: Utilize standard inline comments like `<!-- template: component-name ... -->` as reusable blueprints that can be copy-pasted and instantiated to preserve consistent, repeatable structures (e.g., log entries, active tasks, features).
+  - **Placeholder Interpolation**: Double curly braces `{{placeholder}}` indicate configurable/dynamic entries. Populating them with real, concrete values (e.g., package names, specific constraints) completes the template instantiation process.
 
 ---
 

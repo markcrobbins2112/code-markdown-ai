@@ -49,9 +49,7 @@ title: BUILD
   - [🚀 Execution & Packing Commands](#a-executionpackingcommands) <a id="toc-executionpackingcommands"></a> ^toc-executionpackingcommands
   - [🧪 Post-Build Verification Rules](#a-postbuildverificationrules) <a id="toc-postbuildverificationrules"></a> ^toc-postbuildverificationrules
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-
 ---
-
 ## 📋 Prerequisites & Toolchain Setup
 <a id="a-prerequisitestoolchainsetup"></a>[TOC](#toc-prerequisitestoolchainsetup)
 - **Compiler/Runtime:** {{Specify runtime, e.g., Node.js v20.x, GCC v13.2, Aut2Exe v3.3+}}

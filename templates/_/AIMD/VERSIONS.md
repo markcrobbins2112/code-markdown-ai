@@ -43,14 +43,8 @@ title: VERSIONS
 - [VERSIONS](#a-versions) <a id="toc-versions"></a> ^toc-versions
   - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
   - [🚀 Stable Releases & Milestones](#a-stablereleasesmilestones) <a id="toc-stablereleasesmilestones"></a> ^toc-stablereleasesmilestones
-    - [🏷️ v1.1.0 ({{YYYY-MM-DD}}) - {{Release Update Name}}](#a-v110yyyymmddreleaseupdatename) <a id="toc-v110yyyymmddreleaseupdatename"></a> ^toc-v110yyyymmddreleaseupdatename
-    - [🏷️ v1.0.0 ({{YYYY-MM-DD}}) - {{Baseline Production Launch}}](#a-v100yyyymmddbaselineproductionlaunch) <a id="toc-v100yyyymmddbaselineproductionlaunch"></a> ^toc-v100yyyymmddbaselineproductionlaunch
-  - [🏗️ Pre-Release Iterations (Alpha/Beta Sandbox)](#a-prereleaseiterationsalphabetasandbox) <a id="toc-prereleaseiterationsalphabetasandbox"></a> ^toc-prereleaseiterationsalphabetasandbox
-    - [🏷️ v0.1.0-beta ({{YYYY-MM-DD}})](#a-v010betayyyymmdd) <a id="toc-v010betayyyymmdd"></a> ^toc-v010betayyyymmdd
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-
 ---
-
 ## 🚀 Stable Releases & Milestones
 <a id="a-stablereleasesmilestones"></a>[TOC](#toc-stablereleasesmilestones)
 

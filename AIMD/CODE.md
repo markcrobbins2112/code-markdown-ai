@@ -16,8 +16,10 @@ title: CODE
 <!-- markdownlint-disable MD013 -->
 
 # CODE
+<a id="a-code"></a>[TOC](#toc-code)
 
 ## 📑 AI Primary Files
+<a id="a-aiprimaryfiles"></a>[TOC](#toc-aiprimaryfiles)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)
@@ -33,26 +35,59 @@ title: CODE
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+<!-- TOC location -->
 ## 🔍 Table of Contents
-- [[#Implementation Guidelines]] ^toc-guidelines
-- [[#Markdown Guidelines]] ^toc-markdown
-- [[#Formatting & Syntax Style]] ^toc-syntax
-- [[#🛡️ Robustness & Error-Handling Frameworks]] ^toc-errors
-- [[#Regions Division Style]] ^toc-regions
-- [[#🚀 Go to...]] ^toc-goto
-
+<!-- Maintained by script -->
+- [CODE](#a-code) <a id="toc-code"></a> ^toc-code
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🛠️ Implementation Guidelines](#a-implementationguidelines) <a id="toc-implementationguidelines"></a> ^toc-implementationguidelines
+  - [📝 Markdown Guidelines](#a-markdownguidelines) <a id="toc-markdownguidelines"></a> ^toc-markdownguidelines
+  - [✒️ Formatting & Syntax Style](#a-formattingsyntaxstyle) <a id="toc-formattingsyntaxstyle"></a> ^toc-formattingsyntaxstyle
+  - [🛡️ Robustness & Error-Handling Frameworks](#a-robustnesserrorhandlingframeworks) <a id="toc-robustnesserrorhandlingframeworks"></a> ^toc-robustnesserrorhandlingframeworks
+  - [📂 Regions Division Style](#a-regionsdivisionstyle) <a id="toc-regionsdivisionstyle"></a> ^toc-regionsdivisionstyle
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
 ## 🛠️ Implementation Guidelines
-[[#^toc-guidelines|TOC]]
+<a id="a-implementationguidelines"></a>[TOC](#toc-implementationguidelines)
 - **Encoding Safety**: Preserve UTF-8 signatures. Ensure icons, characters, emojis, and unicode symbols are written cleanly without corruption (mojibake).
 - **Target Changes Only**: Avoid complete file rewrites. Prefer minor, highly precise surgical patches to retain existing code blocks and comments intact.
 
 ## 📝 Markdown Guidelines
-[[#^toc-markdown|TOC]]
+<a id="a-markdownguidelines"></a>[TOC](#toc-markdownguidelines)
 - Use dashes (`-`) instead of asterisks (`*`) for Bullet list items.
 - Maintain UPPERCASE.md documents cleanly with alphabetical features lists, updated logs, and checked backlogs.
+- **TOC and Section Linking Format**:
+  Use the following structure for table of contents and matching heading sections:
+  ```markdown
+  ## section 1
+  Section 1 content
+  - Section 1 more content
+
+  ## section 2
+  Section 2 content
+  - Section 2 more content
+  ```
+- **Code Block Fences inside Details**:
+  Fenced code blocks inside `<details>` elements must specify a language identifier and be surrounded by blank lines:
+  ```markdown
+  <!-- enclosing all fences -->
+  <details>
+      <summary>Summary Title<!-- use lang from fence --></summary>
+
+  ```json
+  {
+      // MD040: Fenced code blocks must specify a language identifier
+      "MD040": true,
+
+      // MD031: Fenced code blocks must be surrounded by blank lines
+      "MD031": true
+  }
+  ```
+
+  </details>
+  ```
 
 ## ✒️ Formatting & Syntax Style
-[[#^toc-syntax|TOC]]
+<a id="a-formattingsyntaxstyle"></a>[TOC](#toc-formattingsyntaxstyle)
 - **Indentation**: {{Specify spacing preference [e.g., "Use tabs for indentation" or "Use 2 spaces"]}}
 - **Braces and Blocks**: {{Specify structural block guidelines [e.g., "Always use braces for control expressions, never inline single-line statements without brackets"]}}
 - **Naming Conventions**: {{Specify casing for variables, functions, and files [e.g., camelCase, PascalCase, snake_case]}}
@@ -61,7 +96,7 @@ title: CODE
 ---
 
 ## 🛡️ Robustness & Error-Handling Frameworks
-[[#^toc-errors|TOC]]
+<a id="a-robustnesserrorhandlingframeworks"></a>[TOC](#toc-robustnesserrorhandlingframeworks)
 - **Primary Paradigm:** {{Specify failure capturing, e.g., Structured Try/Catch blocks, return tuples, or local error code checking values}}
 - **Defensive Coding Checks:** Always validate that external dependencies, arguments, and file paths exist before performing destructive disk mutations.
 - **Logging Integration:** Failures must write details to stderr or an internal diagnostics log before terminating execution.
@@ -74,7 +109,7 @@ title: CODE
   and naming rules to group structures systematically.
 -->
 ## 📂 Regions Division Style
-[[#^toc-regions|TOC]]
+<a id="a-regionsdivisionstyle"></a>[TOC](#toc-regionsdivisionstyle)
 - **Structures**: Wrap classes or data blocks inside system structures regions named `_globals`, `_classes`, or custom container dividers.
 - **Example Regions Map**:
   ```text
@@ -89,7 +124,7 @@ title: CODE
 
 ---
 ## 🚀 Go to...
-[[#^toc-goto|TOC]]
+<a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)

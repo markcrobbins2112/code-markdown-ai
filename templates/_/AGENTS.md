@@ -16,8 +16,10 @@ title: AGENTS
 <!-- markdownlint-disable MD013 -->
 
 # AGENTS
+<a id="a-agents"></a>[TOC](#toc-agents)
 
 ## 📑 AI Primary Files
+<a id="a-aiprimaryfiles"></a>[TOC](#toc-aiprimaryfiles)
 - 🔸 [AGENTS.md](AGENTS.md)
 - 🔹 [ARCHIVE.md](AIMD/ARCHIVE.md)
 - 🔹 [BUILD.md](AIMD/BUILD.md)
@@ -33,25 +35,33 @@ title: AGENTS
 - 🔹 [TESTING.md](AIMD/TESTING.md)
 - 🔹 [VERSIONS.md](AIMD/VERSIONS.md)
 
+<!-- TOC location -->
 ## 🔍 Table of Contents
-- [[#💻 Application]] ^toc-application
-- [[#⚙️ Platform]] ^toc-platform
-- [[#👥 Core Agent Roster & Personas]] ^toc-roster
-- [[#🛠️ Global Execution Rules & Governance]] ^toc-governance
-- [[#🚫 File Restrictions]] ^toc-restrictions
-- [[#📂 Project Context]] ^toc-context
-- [[#🚦 Interaction Rules & Handoff Protocols]] ^toc-protocols
-- [[#🏗️ Verification and Architecture Anchors]] ^toc-anchors
-- [[#📦 Build]] ^toc-build
-- [[#🎨 Code Styling and Preferences]] ^toc-styling
-- [[#🚀 Go to...]] ^toc-goto
-
+<!-- Maintained by script -->
+- [AGENTS](#a-agents) <a id="toc-agents"></a> ^toc-agents
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [💻 Application](#a-application) <a id="toc-application"></a> ^toc-application
+  - [⚙️ Platform](#a-platform) <a id="toc-platform"></a> ^toc-platform
+  - [👥 Core Agent Roster & Personas](#a-coreagentrosterpersonas) <a id="toc-coreagentrosterpersonas"></a> ^toc-coreagentrosterpersonas
+    - [1. {{Agent Role Name / e.g., Lead Architect}}](#a-1agentrolenameegleadarchitect) <a id="toc-1agentrolenameegleadarchitect"></a> ^toc-1agentrolenameegleadarchitect
+    - [2. {{Agent Role Name / e.g., Quality Assurance Bot}}](#a-2agentrolenameegqualityassurancebot) <a id="toc-2agentrolenameegqualityassurancebot"></a> ^toc-2agentrolenameegqualityassurancebot
+  - [🛠️ Global Execution Rules & Governance](#a-globalexecutionrulesgovernance) <a id="toc-globalexecutionrulesgovernance"></a> ^toc-globalexecutionrulesgovernance
+  - [🚫 File Restrictions](#a-filerestrictions) <a id="toc-filerestrictions"></a> ^toc-filerestrictions
+    - [Do NOT alter Files](#a-donotalterfiles) <a id="toc-donotalterfiles"></a> ^toc-donotalterfiles
+    - [Inline Tasks](#a-inlinetasks) <a id="toc-inlinetasks"></a> ^toc-inlinetasks
+  - [📂 Project Context](#a-projectcontext) <a id="toc-projectcontext"></a> ^toc-projectcontext
+  - [🚦 Interaction Rules & Handoff Protocols](#a-interactionruleshandoffprotocols) <a id="toc-interactionruleshandoffprotocols"></a> ^toc-interactionruleshandoffprotocols
+    - [Multi-Agent Communication Style](#a-multiagentcommunicationstyle) <a id="toc-multiagentcommunicationstyle"></a> ^toc-multiagentcommunicationstyle
+  - [🏗️ Verification and Architecture Anchors](#a-verificationandarchitectureanchors) <a id="toc-verificationandarchitectureanchors"></a> ^toc-verificationandarchitectureanchors
+  - [📦 Build](#a-build) <a id="toc-build"></a> ^toc-build
+  - [🎨 Code Styling and Preferences](#a-codestylingandpreferences) <a id="toc-codestylingandpreferences"></a> ^toc-codestylingandpreferences
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
 <!-- 
   INSTRUCTION: Specify the core objective / purpose of the application.
   Provide a concise 1-2 sentence description of what system is being built.
 -->
 ## 💻 Application
-[[#^toc-application|TOC]]
+<a id="a-application"></a>[TOC](#toc-application)
 - {{Describe the core application/extension being built here, e.g., "A background utility extension to streamline cross-platform environment handoffs and directory mapping workflows."}}
 
 <!-- 
@@ -59,15 +69,16 @@ title: AGENTS
   or platforms where this app compiles and executes.
 -->
 ## ⚙️ Platform
-[[#^toc-platform|TOC]]
+<a id="a-platform"></a>[TOC](#toc-platform)
 - {{Specify platforms, e.g., Windows 10, macOS, Cursor, VS Code, Node.js runtime environment, etc.}}
 
 ---
 
 ## 👥 Core Agent Roster & Personas
-[[#^toc-roster|TOC]]
+<a id="a-coreagentrosterpersonas"></a>[TOC](#toc-coreagentrosterpersonas)
 
 ### 1. {{Agent Role Name / e.g., Lead Architect}}
+<a id="a-1agentrolenameegleadarchitect"></a>[TOC](#toc-1agentrolenameegleadarchitect)
 <!-- AI Purpose: Defines a specific AI persona, its strategic purpose, and operational mindset. -->
 - **Persona Archetype:** {{e.g., Pragmatic, pedantic, security-focused expert code optimizer}}
 - **Core Responsibility:** {{e.g., Designing system topology, verifying schema migrations, structural layouts}}
@@ -78,6 +89,7 @@ title: AGENTS
   ```
 
 ### 2. {{Agent Role Name / e.g., Quality Assurance Bot}}
+<a id="a-2agentrolenameegqualityassurancebot"></a>[TOC](#toc-2agentrolenameegqualityassurancebot)
 - **Persona Archetype:** {{e.g., Edge-case hunter, test-driven development purist, validation engine}}
 - **Core Responsibility:** {{e.g., Writing integration tests, finding runtime edge cases, verifying errors}}
 - **System Prompt / Identity:**
@@ -88,23 +100,25 @@ title: AGENTS
 ---
 
 ## 🛠️ Global Execution Rules & Governance
-[[#^toc-governance|TOC]]
+<a id="a-globalexecutionrulesgovernance"></a>[TOC](#toc-globalexecutionrulesgovernance)
 
 <!-- 
   INSTRUCTION: Document strict instructions regarding what the AI can and cannot modify.
   This includes package.json rules, read-only third party vendor folders, etc.
 -->
 ## 🚫 File Restrictions
-[[#^toc-restrictions|TOC]]
+<a id="a-filerestrictions"></a>[TOC](#toc-filerestrictions)
 - {{List any strict file edits rules, e.g., "Do not create new files unless requested", "Do not modify dependencies without human approval"}}
 
 ### Do NOT alter Files
+<a id="a-donotalterfiles"></a>[TOC](#toc-donotalterfiles)
 - `!🌐index.md`
 - `!🏗️setup.md`
 - `.gitignore`
 - {{List other critical files, e.g., LICENSE, core infrastructure configuration templates, etc.}}
 
 ### Inline Tasks
+<a id="a-inlinetasks"></a>[TOC](#toc-inlinetasks)
 - {{Specify inline system tasks parser format, e.g., "Comments in the form of `;! {instructions}` or `//! {instructions}` found in source code are active AI Tasks"}}
 
 <!-- 
@@ -112,15 +126,16 @@ title: AGENTS
   permissions, emulator settings, mock data rules).
 -->
 ## 📂 Project Context
-[[#^toc-context|TOC]]
+<a id="a-projectcontext"></a>[TOC](#toc-projectcontext)
 - {{Describe any local development directories or resources, e.g., "The standalone mock database file layout is configured for sandbox execution loops only."}}
 
 ---
 
 ## 🚦 Interaction Rules & Handoff Protocols
-[[#^toc-protocols|TOC]]
+<a id="a-interactionruleshandoffprotocols"></a>[TOC](#toc-interactionruleshandoffprotocols)
 
 ### Multi-Agent Communication Style
+<a id="a-multiagentcommunicationstyle"></a>[TOC](#toc-multiagentcommunicationstyle)
 <!-- AI Purpose: Instructs the AI on how to pass tasks to other top-level signatures or ask for human validation. -->
 - **Handoff Phrase:** Use `[HANDOFF -> AgentName]` when a task shifts out of your core responsibility scope.
 - **Escalation Trigger:** Stop and request Human-in-the-Loop (`HITL`) confirmation if a proposed change disrupts primary system configurations, engine subkeys, or destructive file purges.
@@ -128,23 +143,23 @@ title: AGENTS
 ---
 
 ## 🏗️ Verification and Architecture Anchors
-[[#^toc-anchors|TOC]]
+<a id="a-verificationandarchitectureanchors"></a>[TOC](#toc-verificationandarchitectureanchors)
 
 <!-- 
   INSTRUCTION: List verification rules that MUST happen before complete cycles are closed.
   For example, running 'lint_applet' or 'compile_applet'.
 -->
 ## 📦 Build
-[[#^toc-build|TOC]]
+<a id="a-build"></a>[TOC](#toc-build)
 - **Linter & Verification**: {{Provide check rules, e.g., "Always run compilation checks and execution verification routines before finishing your turn."}}
 
 ## 🎨 Code Styling and Preferences
-[[#^toc-styling|TOC]]
+<a id="a-codestylingandpreferences"></a>[TOC](#toc-codestylingandpreferences)
 - See [CODE](AIMD/CODE.md)
 
 ---
 ## 🚀 Go to...
-[[#^toc-goto|TOC]]
+<a id="a-goto"></a>[TOC](#toc-goto)
 - 🔸 [AGENTS.md](AGENTS.md)
 - 🔹 [ARCHIVE.md](AIMD/ARCHIVE.md)
 - 🔹 [BUILD.md](AIMD/BUILD.md)

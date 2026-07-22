@@ -16,8 +16,10 @@ title: MANUAL
 <!-- markdownlint-disable MD013 -->
 
 # MANUAL
+<a id="a-manual"></a>[TOC](#toc-manual)
 
 ## 📑 AI Primary Files
+<a id="a-aiprimaryfiles"></a>[TOC](#toc-aiprimaryfiles)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)
@@ -33,24 +35,32 @@ title: MANUAL
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+<!-- TOC location -->
 ## 🔍 Table of Contents
-- [[#📥 Installation & Initial Deployment]] ^toc-install
-- [[#🏗️ 1. Architecture Overview]] ^toc-architecture
-- [[#🧠 2. Core Modules & Systems]] ^toc-modules
-- [[#🔎 3. Core Algorithm & Mathematical Formulas]] ^toc-math
-- [[#🛰️ 4. Commands, Keybindings & Context Flags]] ^toc-commands
-- [[#🔧 5. Workspace Build & Configuration]] ^toc-config
-- [[#🔍 Diagnostics & Common Troubleshooting]] ^toc-diagnostics
-- [[#Go to...]] ^toc-goto
-
+<!-- Maintained by script -->
+- [MANUAL](#a-manual) <a id="toc-manual"></a> ^toc-manual
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [📥 Installation & Initial Deployment](#a-installationinitialdeployment) <a id="toc-installationinitialdeployment"></a> ^toc-installationinitialdeployment
+    - [Setup Sequence](#a-setupsequence) <a id="toc-setupsequence"></a> ^toc-setupsequence
+  - [🏗️ 1. Architecture Overview](#a-1architectureoverview) <a id="toc-1architectureoverview"></a> ^toc-1architectureoverview
+  - [🧠 2. Core Modules & Systems](#a-2coremodulessystems) <a id="toc-2coremodulessystems"></a> ^toc-2coremodulessystems
+  - [🔎 3. Core Algorithm & Mathematical Formulas](#a-3corealgorithmmathematicalformulas) <a id="toc-3corealgorithmmathematicalformulas"></a> ^toc-3corealgorithmmathematicalformulas
+  - [🛰️ 4. Commands, Keybindings & Context Flags](#a-4commandskeybindingscontextflags) <a id="toc-4commandskeybindingscontextflags"></a> ^toc-4commandskeybindingscontextflags
+  - [🔧 5. Workspace Build & Configuration](#a-5workspacebuildconfiguration) <a id="toc-5workspacebuildconfiguration"></a> ^toc-5workspacebuildconfiguration
+  - [🔍 Diagnostics & Common Troubleshooting](#a-diagnosticscommontroubleshooting) <a id="toc-diagnosticscommontroubleshooting"></a> ^toc-diagnosticscommontroubleshooting
+    - [Known Failure States & Remediations](#a-knownfailurestatesremediations) <a id="toc-knownfailurestatesremediations"></a> ^toc-knownfailurestatesremediations
+      - [🚨 Symptom: "The environment variable '{{CORE_ROOT}}' is not defined."](#a-symptomtheenvironmentvariablecorerootisnotdefined) <a id="toc-symptomtheenvironmentvariablecorerootisnotdefined"></a> ^toc-symptomtheenvironmentvariablecorerootisnotdefined
+      - [🚨 Symptom: Changes apply to files, but the visual interface does not update.](#a-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate) <a id="toc-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate"></a> ^toc-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
 This guide describes the structural architecture, module layout, internal algorithms, optimization behaviors, and technical specifications of the **{{Specify Application Name}}** codebase.
 
 ---
 
 ## 📥 Installation & Initial Deployment
-[[#^toc-install|TOC]]
+<a id="a-installationinitialdeployment"></a>[TOC](#toc-installationinitialdeployment)
 
 ### Setup Sequence
+<a id="a-setupsequence"></a>[TOC](#toc-setupsequence)
 - 1. **Compile/Build Assets:** Run the compile script or build pipeline as documented in `BUILD.md`.
 - 2. **Apply Configurations:** Run administrative scripts or system configurations required for the base application environment.
 - 3. **Register Components:** Execute target registry configurations or system file bindings to link the software with the host operating system.
@@ -62,7 +72,7 @@ This guide describes the structural architecture, module layout, internal algori
   Include raw ASCII boxes or diagrams to make the architecture immediately obvious.
 -->
 ## 🏗️ 1. Architecture Overview
-[[#^toc-architecture|TOC]]
+<a id="a-1architectureoverview"></a>[TOC](#toc-1architectureoverview)
 ```text
  +-----------------------------------------------------------------+
 
@@ -93,7 +103,7 @@ This guide describes the structural architecture, module layout, internal algori
   and persistent background loops that govern state transitions.
 -->
 ## 🧠 2. Core Modules & Systems
-[[#^toc-modules|TOC]]
+<a id="a-2coremodulessystems"></a>[TOC](#toc-2coremodulessystems)
 - **{{System Name / e.g., Engine Compiler}}**: {{Describe internal class interfaces, global trackers, state variables, and callbacks}}
 - **{{System Name / e.g., Polling Worker}}**: {{Describe loops, timing triggers, and resource consumption guards}}
 
@@ -104,7 +114,7 @@ This guide describes the structural architecture, module layout, internal algori
   Represent equations cleanly in LaTeX format (e.g. $$ formula $$) with detailed variable legends.
 -->
 ## 🔎 3. Core Algorithm & Mathematical Formulas
-[[#^toc-math|TOC]]
+<a id="a-3corealgorithmmathematicalformulas"></a>[TOC](#toc-3corealgorithmmathematicalformulas)
 {{Describe the logical steps, logic gates, conditional switches, or core algorithm steps}}
 
 $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}}} + \text{{{Var 2}}}}{\text{{{Var 3}}}}\right)$$
@@ -119,7 +129,7 @@ $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}
   modifier mappings, context filters, and background triggering gates.
 -->
 ## 🛰️ 4. Commands, Keybindings & Context Flags
-[[#^toc-commands|TOC]]
+<a id="a-4commandskeybindingscontextflags"></a>[TOC](#toc-4commandskeybindingscontextflags)
 - **{{Action Title / ID}}**:
   - **Key combinations**: `{{Keys / e.g., Win+Alt+X}}`
   - **Contextual triggers**: `{{Filters list / e.g., window_class=TargetApp}}`
@@ -132,7 +142,7 @@ $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}
   and properties mapping. Highlight how to customize settings.
 -->
 ## 🔧 5. Workspace Build & Configuration
-[[#^toc-config|TOC]]
+<a id="a-5workspacebuildconfiguration"></a>[TOC](#toc-5workspacebuildconfiguration)
 - **Environment Variable:** `{{CORE_ROOT}}`
   - **Purpose:** Identifies the absolute path to the main physical asset directory.
   - **Expected Format:** `{{C:\Path\To\MainDirectory}}` (No trailing backslash)
@@ -143,21 +153,24 @@ $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}
 ---
 
 ## 🔍 Diagnostics & Common Troubleshooting
-[[#^toc-diagnostics|TOC]]
+<a id="a-diagnosticscommontroubleshooting"></a>[TOC](#toc-diagnosticscommontroubleshooting)
 
 ### Known Failure States & Remediations
+<a id="a-knownfailurestatesremediations"></a>[TOC](#toc-knownfailurestatesremediations)
 
 #### 🚨 Symptom: "The environment variable '{{CORE_ROOT}}' is not defined."
+<a id="a-symptomtheenvironmentvariablecorerootisnotdefined"></a>[TOC](#toc-symptomtheenvironmentvariablecorerootisnotdefined)
 - **Root Cause:** The application was triggered before the system or user environment profile saved the location variable.
 - **Remediation:** Run a system setup terminal command to bind the path, or manually apply it via host operating system environment parameters.
 
 #### 🚨 Symptom: Changes apply to files, but the visual interface does not update.
+<a id="a-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate"></a>[TOC](#toc-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate)
 - **Root Cause:** The operating system shell is serving a cached variation of the directory infrastructure layout.
 - **Remediation:** Re-trigger a shell refresh cycle or restart the host file architecture window manager.
 
 ---
 ## 🚀 Go to...
-[[#^toc-goto|TOC]]
+<a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)

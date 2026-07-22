@@ -6,17 +6,39 @@
     "type": "module",
     "icon": "icon.jpg",
     "engines": {
-      "node": ">=20.0.0"
+        "node": ">=20.0.0"
     },
     "scripts": {
-      "merge": "node index.js"
+        "dev": "tsx server.ts",
+        "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
+        "start": "node dist/server.cjs",
+        "lint": "echo 'No lint step required'",
+        "merge": "node index.js"
     },
     "keywords": [
-      "autoit",
-      "workspace",
-      "template"
+        "autoit",
+        "workspace",
+        "template"
     ],
     "author": "",
-    "license": "ISC"
-  }
-  
+    "license": "ISC",
+    "dependencies": {
+        "@types/express": "^5.0.6",
+        "@types/node": "^26.1.1",
+        "@types/react": "^19.2.17",
+        "@types/react-dom": "^19.2.3",
+        "@vitejs/plugin-react": "^6.0.4",
+        "express": "^5.2.1",
+        "lucide-react": "^1.25.0",
+        "react": "^19.2.8",
+        "react-dom": "^19.2.8",
+        "typescript": "^7.0.2",
+        "vite": "^8.1.5"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.3.3",
+        "esbuild": "^0.28.1",
+        "tailwindcss": "^4.3.3",
+        "tsx": "^4.23.1"
+    }
+}

@@ -17,8 +17,10 @@ title: SPEC
 <!-- markdownlint-disable MD013 -->
 
 # SPEC
+<a id="a-spec"></a>[TOC](#toc-spec)
 
 ## 📑 AI Primary Files
+<a id="a-aiprimaryfiles"></a>[TOC](#toc-aiprimaryfiles)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)
@@ -34,22 +36,31 @@ title: SPEC
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+<!-- TOC location -->
 ## 🔍 Table of Contents
-- [[#🔗 External Application Protocols & URI Schemes]] ^toc-uri
-- [[#💻 Native OS Integration Details]] ^toc-os
-- [[#📋 Originally Requested Specifications]] ^toc-requested
-- [[#🎯 Implemented Technical Concerns & Optimization Features]] ^toc-optimization
-- [[#🚦 Internal Function Signatures & System Exit Codes]] ^toc-codes
-- [[#Go to...]] ^toc-goto
-
+<!-- Maintained by script -->
+- [SPEC](#a-spec) <a id="toc-spec"></a> ^toc-spec
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🔗 External Application Protocols & URI Schemes](#a-externalapplicationprotocolsurischemes) <a id="toc-externalapplicationprotocolsurischemes"></a> ^toc-externalapplicationprotocolsurischemes
+    - [{{Protocol/Application Name}} Link Contract](#a-protocolapplicationnamelinkcontract) <a id="toc-protocolapplicationnamelinkcontract"></a> ^toc-protocolapplicationnamelinkcontract
+  - [💻 Native OS Integration Details](#a-nativeosintegrationdetails) <a id="toc-nativeosintegrationdetails"></a> ^toc-nativeosintegrationdetails
+    - [Registry / Configuration Mappings](#a-registryconfigurationmappings) <a id="toc-registryconfigurationmappings"></a> ^toc-registryconfigurationmappings
+    - [File & Folder Attribute Masks](#a-filefolderattributemasks) <a id="toc-filefolderattributemasks"></a> ^toc-filefolderattributemasks
+  - [📋 Originally Requested Specifications](#a-originallyrequestedspecifications) <a id="toc-originallyrequestedspecifications"></a> ^toc-originallyrequestedspecifications
+  - [🎯 Implemented Technical Concerns & Optimization Features](#a-implementedtechnicalconcernsoptimizationfeatures) <a id="toc-implementedtechnicalconcernsoptimizationfeatures"></a> ^toc-implementedtechnicalconcernsoptimizationfeatures
+  - [🚦 Internal Function Signatures & System Exit Codes](#a-internalfunctionsignaturessystemexitcodes) <a id="toc-internalfunctionsignaturessystemexitcodes"></a> ^toc-internalfunctionsignaturessystemexitcodes
+    - [Engine Error / Exit Status Codes](#a-engineerrorexitstatuscodes) <a id="toc-engineerrorexitstatuscodes"></a> ^toc-engineerrorexitstatuscodes
+    - [Data Models & State Layouts](#a-datamodelsstatelayouts) <a id="toc-datamodelsstatelayouts"></a> ^toc-datamodelsstatelayouts
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
 This document compiles the user requirements and instructions from `AGENTS.md` and related files and provides detailed documentation of how the extension was architected and built.
 
 ---
 
 ## 🔗 External Application Protocols & URI Schemes
-[[#^toc-uri|TOC]]
+<a id="a-externalapplicationprotocolsurischemes"></a>[TOC](#toc-externalapplicationprotocolsurischemes)
 
 ### {{Protocol/Application Name}} Link Contract
+<a id="a-protocolapplicationnamelinkcontract"></a>[TOC](#toc-protocolapplicationnamelinkcontract)
 - **Target Schema:** `{{schema://action}}`
 - **Query String Map:**
 
@@ -61,29 +72,31 @@ This document compiles the user requirements and instructions from `AGENTS.md` a
 ---
 
 ## 💻 Native OS Integration Details
-[[#^toc-os|TOC]]
+<a id="a-nativeosintegrationdetails"></a>[TOC](#toc-nativeosintegrationdetails)
 
 ### Registry / Configuration Mappings
+<a id="a-registryconfigurationmappings"></a>[TOC](#toc-registryconfigurationmappings)
 - **System Hook Target:** `{{HKEY_CLASSES_ROOT\Directory\shell\YourAction}}`
 - **Properties Mapping:**
   - `{{KeyName}}` (Default): `"{{Action Display Name}}"`
   - `"{{Icon}}"`: `{{REG_SZ}}` absolute path to targeted graphic resource asset.
 
 ### File & Folder Attribute Masks
+<a id="a-filefolderattributemasks"></a>[TOC](#toc-filefolderattributemasks)
 - **Configuration Context Target:** `{{filename.ext}}` (Must be set to `{{+H}}` Hidden and `{{+S}}` System).
 - **Directory Workspace Parent:** Must have the `{{+R}}` Read-Only flag set for host engine processing loop.
 
 ---
 
 ## 📋 Originally Requested Specifications
-[[#^toc-requested|TOC]]
+<a id="a-originallyrequestedspecifications"></a>[TOC](#toc-originallyrequestedspecifications)
 - **{{Request Guideline Title}}**: {{Describe originally listed conditions, specifications, and layout bounds}}
 - **{{Request Guideline Title}}**: {{Describe originally listed conditions, specifications, and layout bounds}}
 
 ---
 
 ## 🎯 Implemented Technical Concerns & Optimization Features
-[[#^toc-optimization|TOC]]
+<a id="a-implementedtechnicalconcernsoptimizationfeatures"></a>[TOC](#toc-implementedtechnicalconcernsoptimizationfeatures)
 - **{{Optimization / Safety Feature Name}}**:
   - **The Problem**: {{What technical pitfall, thread lock, crash threat, or memory leaks could occur}}
   - **The Solution / Code Implementation**: {{How the code solves this elegantly, citing direct modules, APIs, or loop wrappers used}}
@@ -94,9 +107,10 @@ This document compiles the user requirements and instructions from `AGENTS.md` a
 ---
 
 ## 🚦 Internal Function Signatures & System Exit Codes
-[[#^toc-codes|TOC]]
+<a id="a-internalfunctionsignaturessystemexitcodes"></a>[TOC](#toc-internalfunctionsignaturessystemexitcodes)
 
 ### Engine Error / Exit Status Codes
+<a id="a-engineerrorexitstatuscodes"></a>[TOC](#toc-engineerrorexitstatuscodes)
 
 | Code (Integer) | Semantic Definition | Trigger Condition |
 | :--- | :--- | :--- |
@@ -107,6 +121,10 @@ This document compiles the user requirements and instructions from `AGENTS.md` a
 | `4` | `{{ERR_LINK_COLLISION}}` | Colliding structural link or directory target already occupied. |
 
 ### Data Models & State Layouts
+<a id="a-datamodelsstatelayouts"></a>[TOC](#toc-datamodelsstatelayouts)
+<details>
+<summary>🖥️ INI</summary>
+
 ```ini
 ; Expected raw configuration template dataset example
 [{{SectionHeader}}]
@@ -114,9 +132,11 @@ This document compiles the user requirements and instructions from `AGENTS.md` a
 {{IndexName}}={{0}}
 ```
 
+</details>
+
 ---
 ## 🚀 Go to...
-[[#^toc-goto|TOC]]
+<a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)

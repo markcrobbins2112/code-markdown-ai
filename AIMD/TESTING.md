@@ -17,8 +17,10 @@ title: TESTING
 <!-- markdownlint-disable MD013 -->
 
 # TESTING
+<a id="a-testing"></a>[TOC](#toc-testing)
 
 ## 📑 AI Primary Files
+<a id="a-aiprimaryfiles"></a>[TOC](#toc-aiprimaryfiles)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)
@@ -34,21 +36,25 @@ title: TESTING
 - 🔸 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+<!-- TOC location -->
 ## 🔍 Table of Contents
-- [[#🔵 1. Setup & Environment Initializations]] ^toc-setup
-- [[#🟢 2. Primary Functionality & Core Operations]] ^toc-core
-- [[#⚡ 3. Granular Property Checks & Edge Boundaries]] ^toc-edge
-- [[#🕹️ 4. Layout, Rendering & States Loops]] ^toc-rendering
-- [[#🚀 5. Advanced Integrations, Backends & Performance Checks]] ^toc-advanced
-- [[#🗃️ QA Validation History (Sign-Off Log)]] ^toc-history
-- [[#🚀 Go to...]] ^toc-goto
-
+<!-- Maintained by script -->
+- [TESTING](#a-testing) <a id="toc-testing"></a> ^toc-testing
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🔵 1. Setup & Environment Initializations](#a-1setupenvironmentinitializations) <a id="toc-1setupenvironmentinitializations"></a> ^toc-1setupenvironmentinitializations
+  - [🟢 2. Primary Functionality & Core Operations](#a-2primaryfunctionalitycoreoperations) <a id="toc-2primaryfunctionalitycoreoperations"></a> ^toc-2primaryfunctionalitycoreoperations
+  - [⚡ 3. Granular Property Checks & Edge Boundaries](#a-3granularpropertychecksedgeboundaries) <a id="toc-3granularpropertychecksedgeboundaries"></a> ^toc-3granularpropertychecksedgeboundaries
+  - [🕹️ 4. Layout, Rendering & States Loops](#a-4layoutrenderingstatesloops) <a id="toc-4layoutrenderingstatesloops"></a> ^toc-4layoutrenderingstatesloops
+  - [🚀 5. Advanced Integrations, Backends & Performance Checks](#a-5advancedintegrationsbackendsperformancechecks) <a id="toc-5advancedintegrationsbackendsperformancechecks"></a> ^toc-5advancedintegrationsbackendsperformancechecks
+  - [🗃️ QA Validation History (Sign-Off Log)](#a-qavalidationhistorysignofflog) <a id="toc-qavalidationhistorysignofflog"></a> ^toc-qavalidationhistorysignofflog
+    - [📅 [YYYY-MM-DD] - Build v{{X.X.X}}](#a-yyyymmddbuildvxxx) <a id="toc-yyyymmddbuildvxxx"></a> ^toc-yyyymmddbuildvxxx
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
 You can use this interactive test sheet directly with VS Code / Cursor to verify that all systems in **{{Specify Program Name}}** are fully functional. Put your cursor on these checkbox lines, and mark them done!
 
 ---
 
 ## 🔵 1. Setup & Environment Initializations
-[[#^toc-setup|TOC]]
+<a id="a-1setupenvironmentinitializations"></a>[TOC](#toc-1setupenvironmentinitializations)
 - [ ] {{Test Scenario/Module Title}}
   - **Instructions**: {{Give step-by-step guidance on how to trigger this test case}}
   - **Expected Results**: {{Explain what successful outcome renders, what audible tone plays, or what logs are committed}}
@@ -57,25 +63,25 @@ You can use this interactive test sheet directly with VS Code / Cursor to verify
   - **Expected Results**: {{Details}}
 
 ## 🟢 2. Primary Functionality & Core Operations
-[[#^toc-core|TOC]]
+<a id="a-2primaryfunctionalitycoreoperations"></a>[TOC](#toc-2primaryfunctionalitycoreoperations)
 - [ ] {{Test Scenario/Module Title}}
   - **Instructions**: {{Details}}
   - **Expected Results**: {{Details}}
 
 ## ⚡ 3. Granular Property Checks & Edge Boundaries
-[[#^toc-edge|TOC]]
+<a id="a-3granularpropertychecksedgeboundaries"></a>[TOC](#toc-3granularpropertychecksedgeboundaries)
 - [ ] {{Test Scenario/Module Title}}
   - **Instructions**: {{Details}}
   - **Expected Results**: {{Details}}
 
 ## 🕹️ 4. Layout, Rendering & States Loops
-[[#^toc-rendering|TOC]]
+<a id="a-4layoutrenderingstatesloops"></a>[TOC](#toc-4layoutrenderingstatesloops)
 - [ ] {{Test Scenario/Module Title}}
   - **Instructions**: {{Details}}
   - **Expected Results**: {{Details}}
 
 ## 🚀 5. Advanced Integrations, Backends & Performance Checks
-[[#^toc-advanced|TOC]]
+<a id="a-5advancedintegrationsbackendsperformancechecks"></a>[TOC](#toc-5advancedintegrationsbackendsperformancechecks)
 - [ ] {{Test Scenario/Module Title}}
   - **Instructions**: {{Details}}
   - **Expected Results**: {{Details}}
@@ -83,9 +89,10 @@ You can use this interactive test sheet directly with VS Code / Cursor to verify
 ---
 
 ## 🗃️ QA Validation History (Sign-Off Log)
-[[#^toc-history|TOC]]
+<a id="a-qavalidationhistorysignofflog"></a>[TOC](#toc-qavalidationhistorysignofflog)
 
 ### 📅 [YYYY-MM-DD] - Build v{{X.X.X}}
+<a id="a-yyyymmddbuildvxxx"></a>[TOC](#toc-yyyymmddbuildvxxx)
 - **Testing Agent:** {{e.g., Quality Assurance Bot / reference AGENTS.md}}
 - **Passed Cases:** {{List matching scenario titles that passed baseline validations}}
 - **Failed Cases / Notes:** {{None, or list issues found during test loop}}
@@ -93,7 +100,7 @@ You can use this interactive test sheet directly with VS Code / Cursor to verify
 
 ---
 ## 🚀 Go to...
-[[#^toc-goto|TOC]]
+<a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)

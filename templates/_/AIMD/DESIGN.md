@@ -16,8 +16,10 @@ title: DESIGN
 <!-- markdownlint-disable MD013 -->
 
 # DESIGN
+<a id="a-design"></a>[TOC](#toc-design)
 
 ## 📑 AI Primary Files
+<a id="a-aiprimaryfiles"></a>[TOC](#toc-aiprimaryfiles)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)
@@ -33,22 +35,25 @@ title: DESIGN
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+<!-- TOC location -->
 ## 🔍 Table of Contents
-- [[#🗺️ System Topology & Context Map]] ^toc-topology
-- [[#💻 High-Level Components & Communication]] ^toc-components
-- [[#💾 Data Architecture & Schema Rules]] ^toc-data
-- [[#📂 Core File Structure Layout]] ^toc-layout
-- [[#🚦 Design Principles & Guardrails]] ^toc-guardrails
-- [[#🚀 Go to...]] ^toc-goto
-
+<!-- Maintained by script -->
+- [DESIGN](#a-design) <a id="toc-design"></a> ^toc-design
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🗺️ System Topology & Context Map](#a-systemtopologycontextmap) <a id="toc-systemtopologycontextmap"></a> ^toc-systemtopologycontextmap
+  - [💻 High-Level Components & Communication](#a-highlevelcomponentscommunication) <a id="toc-highlevelcomponentscommunication"></a> ^toc-highlevelcomponentscommunication
+  - [💾 Data Architecture & Schema Rules](#a-dataarchitectureschemarules) <a id="toc-dataarchitectureschemarules"></a> ^toc-dataarchitectureschemarules
+  - [📂 Core File Structure Layout](#a-corefilestructurelayout) <a id="toc-corefilestructurelayout"></a> ^toc-corefilestructurelayout
+  - [🚦 Design Principles & Guardrails](#a-designprinciplesguardrails) <a id="toc-designprinciplesguardrails"></a> ^toc-designprinciplesguardrails
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
 ## 🗺️ System Topology & Context Map
-[[#^toc-topology|TOC]]
+<a id="a-systemtopologycontextmap"></a>[TOC](#toc-systemtopologycontextmap)
 - **Architecture Style:** {{Specify pattern, e.g., Modular Monolith, MVC, Layered Service Architecture}}
 - **Primary Language Stack:** {{Specify base languages core, e.g., Node.js TypeScript, C#, AutoIt3}}
 - **Frameworks & Core Runtimes:** {{List engine bindings or frameworks, e.g., Express, SQLite, .NET Core}}
 
 ## 💻 High-Level Components & Communication
-[[#^toc-components|TOC]]
+<a id="a-highlevelcomponentscommunication"></a>[TOC](#toc-highlevelcomponentscommunication)
 - **Frontend/Client:** {{Describe presentation tier or entry runner mechanism, e.g., CLI parsing, Web UI}}
 - **Backend Core:** {{Describe engine state controller role, validation loops, and configuration mapping management}}
 - **External Integration:** {{Specify OS endpoints, hardware hooks, APIs, or custom protocol link delivery handlers}}
@@ -56,12 +61,12 @@ title: DESIGN
 ---
 
 ## 💾 Data Architecture & Schema Rules
-[[#^toc-data|TOC]]
+<a id="a-dataarchitectureschemarules"></a>[TOC](#toc-dataarchitectureschemarules)
 - **Storage Type:** {{Specify persistence footprint, e.g., Flat JSON datasets, INI variables, Relational schemas}}
 - **State Constraints:** {{Define hard configuration persistence parameters, e.g., Environment configuration isolation rules}}
 
 ## 📂 Core File Structure Layout
-[[#^toc-layout|TOC]]
+<a id="a-corefilestructurelayout"></a>[TOC](#toc-corefilestructurelayout)
 ```text
 📂 Project Root/
 ├── 📂 {{source_dir}}/     # Core business logic execution modules
@@ -73,14 +78,14 @@ title: DESIGN
 ---
 
 ## 🚦 Design Principles & Guardrails
-[[#^toc-guardrails|TOC]]
+<a id="a-designprinciplesguardrails"></a>[TOC](#toc-designprinciplesguardrails)
 - **Dependency Minimization:** Avoid adding external packages/libraries unless natively impossible.
 - **Separation of Concerns:** Keep presentation/UI entirely decoupled from system-level business logic.
 - **Security Constraints:** {{Specify validation rules, e.g., Absolute sanitization metrics on incoming path parameters against injection mutations}}
 
 ---
 ## 🚀 Go to...
-[[#^toc-goto|TOC]]
+<a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)
 - 🔹 [ARCHIVE.md](ARCHIVE.md)
 - 🔹 [BUILD.md](BUILD.md)

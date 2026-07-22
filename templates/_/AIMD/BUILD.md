@@ -3,7 +3,7 @@ title: BUILD
 ---
 
 <!-- # TEMPLATE: BUILD.template.md -->
-<!-- 
+<!--
 # BUILD
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
@@ -36,6 +36,8 @@ title: BUILD
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+---
+
 <!-- TOC location -->
 ## 🔍 Table of Contents
 <!-- Maintained by script -->
@@ -47,6 +49,9 @@ title: BUILD
   - [🚀 Execution & Packing Commands](#a-executionpackingcommands) <a id="toc-executionpackingcommands"></a> ^toc-executionpackingcommands
   - [🧪 Post-Build Verification Rules](#a-postbuildverificationrules) <a id="toc-postbuildverificationrules"></a> ^toc-postbuildverificationrules
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+
+---
+
 ## 📋 Prerequisites & Toolchain Setup
 <a id="a-prerequisitestoolchainsetup"></a>[TOC](#toc-prerequisitestoolchainsetup)
 - **Compiler/Runtime:** {{Specify runtime, e.g., Node.js v20.x, GCC v13.2, Aut2Exe v3.3+}}
@@ -55,7 +60,7 @@ title: BUILD
 
 ---
 
-<!-- 
+<!--
   INSTRUCTION: Detail the high-level architecture of the build system.
   Mention variables compilation pathways, compiler tools, preprocessors, etc.
 -->
@@ -63,6 +68,7 @@ title: BUILD
 <a id="a-buildpackagingpipeline"></a>[TOC](#toc-buildpackagingpipeline)
 - {{Describe the compilation pipeline here, with step-by-step logic detailing how source code converts into running software}}
 
+---
 ### 📦 Key Components
 <a id="a-keycomponents"></a>[TOC](#toc-keycomponents)
 - **`{{Component Path}}`**: {{Purpose of this file/directory inside the compilation chain}}
@@ -70,8 +76,8 @@ title: BUILD
 
 ---
 
-<!-- 
-  INSTRUCTION: List the literal, usable CLI shell commands for restoring packages, 
+<!--
+  INSTRUCTION: List the literal, usable CLI shell commands for restoring packages,
   launching development modes, linting files, and packaging production bundles.
 -->
 ## 🚀 Execution & Packing Commands

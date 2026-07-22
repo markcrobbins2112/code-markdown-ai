@@ -3,13 +3,13 @@ title: README
 ---
 
 <!-- # TEMPLATE: README.template.md -->
-<!-- 
+<!--
 # README
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
-# This file tracks formal specifications, comparing originally requested guidelines 
+# This file tracks formal specifications, comparing originally requested guidelines
 # against actual implemented items. Document architectural challenges, optimization rules,
 # compatibility constraints, and platform limits.
 -->
@@ -17,10 +17,12 @@ title: README
 
 <!-- markdownlint-disable MD013 -->
 
+<!-- template: readme-header
 # {{package: displayName}}
 <a id="a-packagedisplayname"></a>[TOC](#toc-packagedisplayname)
 
 {{package: description}}
+-->
 
 ![icon](icon.jpg)
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/markcrobbins)

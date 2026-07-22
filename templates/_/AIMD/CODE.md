@@ -3,13 +3,13 @@ title: CODE
 ---
 
 <!-- # TEMPLATE: CODE.template.md -->
-<!-- 
+<!--
 # CODE
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
-# This file governs programming guidelines, syntax conventions, indentation (tabs vs spaces), 
+# This file governs programming guidelines, syntax conventions, indentation (tabs vs spaces),
 # ordering, and regions formatting. Every single code file must adhere strictly to these rules!
 -->
 
@@ -35,6 +35,8 @@ title: CODE
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+---
+
 <!-- TOC location -->
 ## 🔍 Table of Contents
 <!-- Maintained by script -->
@@ -46,10 +48,14 @@ title: CODE
   - [🛡️ Robustness & Error-Handling Frameworks](#a-robustnesserrorhandlingframeworks) <a id="toc-robustnesserrorhandlingframeworks"></a> ^toc-robustnesserrorhandlingframeworks
   - [📂 Regions Division Style](#a-regionsdivisionstyle) <a id="toc-regionsdivisionstyle"></a> ^toc-regionsdivisionstyle
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+---
+
 ## 🛠️ Implementation Guidelines
 <a id="a-implementationguidelines"></a>[TOC](#toc-implementationguidelines)
 - **Encoding Safety**: Preserve UTF-8 signatures. Ensure icons, characters, emojis, and unicode symbols are written cleanly without corruption (mojibake).
 - **Target Changes Only**: Avoid complete file rewrites. Prefer minor, highly precise surgical patches to retain existing code blocks and comments intact.
+
+---
 
 ## 📝 Markdown Guidelines
 <a id="a-markdownguidelines"></a>[TOC](#toc-markdownguidelines)
@@ -113,6 +119,8 @@ title: CODE
 - use
 - [../test.jsonc](../test.jsonc)
 
+---
+
 ## ✒️ Formatting & Syntax Style
 <a id="a-formattingsyntaxstyle"></a>[TOC](#toc-formattingsyntaxstyle)
 - **Indentation**: {{Specify spacing preference [e.g., "Use tabs for indentation" or "Use 2 spaces"]}}
@@ -131,8 +139,8 @@ title: CODE
 
 ---
 
-<!-- 
-  INSTRUCTION: Specify standard regions delimiters (#region / #endregion) 
+<!--
+  INSTRUCTION: Specify standard regions delimiters (#region / #endregion)
   and naming rules to group structures systematically.
 -->
 ## 📂 Regions Division Style

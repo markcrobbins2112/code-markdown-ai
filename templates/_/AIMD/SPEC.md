@@ -3,13 +3,13 @@ title: SPEC
 ---
 
 <!-- # TEMPLATE: SPEC.template.md -->
-<!-- 
+<!--
 # SPEC
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
-# This file tracks formal specifications, comparing originally requested guidelines 
+# This file tracks formal specifications, comparing originally requested guidelines
 # against actual implemented items. Document architectural challenges, optimization rules,
 # compatibility constraints, and platform limits.
 -->
@@ -18,6 +18,9 @@ title: SPEC
 
 # SPEC
 <a id="a-spec"></a>[TOC](#toc-spec)
+
+This document compiles the user requirements and instructions from `AGENTS.md` and related files and provides detailed documentation of how the extension was architected and built.
+
 
 ## 📑 AI Primary Files
 <a id="a-aiprimaryfiles"></a>[TOC](#toc-aiprimaryfiles)
@@ -36,6 +39,8 @@ title: SPEC
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+---
+
 <!-- TOC location -->
 ## 🔍 Table of Contents
 <!-- Maintained by script -->
@@ -52,13 +57,13 @@ title: SPEC
     - [Engine Error / Exit Status Codes](#a-engineerrorexitstatuscodes) <a id="toc-engineerrorexitstatuscodes"></a> ^toc-engineerrorexitstatuscodes
     - [Data Models & State Layouts](#a-datamodelsstatelayouts) <a id="toc-datamodelsstatelayouts"></a> ^toc-datamodelsstatelayouts
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-This document compiles the user requirements and instructions from `AGENTS.md` and related files and provides detailed documentation of how the extension was architected and built.
 
 ---
 
 ## 🔗 External Application Protocols & URI Schemes
 <a id="a-externalapplicationprotocolsurischemes"></a>[TOC](#toc-externalapplicationprotocolsurischemes)
 
+<!-- template: link contract
 ### {{Protocol/Application Name}} Link Contract
 <a id="a-protocolapplicationnamelinkcontract"></a>[TOC](#toc-protocolapplicationnamelinkcontract)
 - **Target Schema:** `{{schema://action}}`
@@ -68,47 +73,55 @@ This document compiles the user requirements and instructions from `AGENTS.md` a
   | :--- | :--- | :--- | :--- |
   | `{{param1}}` | `{{String}}` | Yes | {{Absolute target path. Must be URL-encoded (UTF-8).}} |
   | `{{param2}}` | `{{String}}` | No | {{Optional workspace name override fallback logic.}} |
+-->
 
 ---
 
 ## 💻 Native OS Integration Details
 <a id="a-nativeosintegrationdetails"></a>[TOC](#toc-nativeosintegrationdetails)
 
+<!-- template: config
 ### Registry / Configuration Mappings
 <a id="a-registryconfigurationmappings"></a>[TOC](#toc-registryconfigurationmappings)
 - **System Hook Target:** `{{HKEY_CLASSES_ROOT\Directory\shell\YourAction}}`
 - **Properties Mapping:**
   - `{{KeyName}}` (Default): `"{{Action Display Name}}"`
   - `"{{Icon}}"`: `{{REG_SZ}}` absolute path to targeted graphic resource asset.
+-->
 
+<!-- template: file attr
 ### File & Folder Attribute Masks
 <a id="a-filefolderattributemasks"></a>[TOC](#toc-filefolderattributemasks)
 - **Configuration Context Target:** `{{filename.ext}}` (Must be set to `{{+H}}` Hidden and `{{+S}}` System).
 - **Directory Workspace Parent:** Must have the `{{+R}}` Read-Only flag set for host engine processing loop.
+-->
 
 ---
 
 ## 📋 Originally Requested Specifications
 <a id="a-originallyrequestedspecifications"></a>[TOC](#toc-originallyrequestedspecifications)
+
+<!-- template: request
 - **{{Request Guideline Title}}**: {{Describe originally listed conditions, specifications, and layout bounds}}
-- **{{Request Guideline Title}}**: {{Describe originally listed conditions, specifications, and layout bounds}}
+-->
 
 ---
 
 ## 🎯 Implemented Technical Concerns & Optimization Features
 <a id="a-implementedtechnicalconcernsoptimizationfeatures"></a>[TOC](#toc-implementedtechnicalconcernsoptimizationfeatures)
-- **{{Optimization / Safety Feature Name}}**:
-  - **The Problem**: {{What technical pitfall, thread lock, crash threat, or memory leaks could occur}}
-  - **The Solution / Code Implementation**: {{How the code solves this elegantly, citing direct modules, APIs, or loop wrappers used}}
+
+<!-- template: optimization
 - **{{Optimization / Safety Feature Name}}**:
   - **The Problem**: {{Details}}
   - **The Solution / Code Implementation**: {{Details}}
+-->
 
 ---
 
 ## 🚦 Internal Function Signatures & System Exit Codes
 <a id="a-internalfunctionsignaturessystemexitcodes"></a>[TOC](#toc-internalfunctionsignaturessystemexitcodes)
 
+<!-- template: status codes
 ### Engine Error / Exit Status Codes
 <a id="a-engineerrorexitstatuscodes"></a>[TOC](#toc-engineerrorexitstatuscodes)
 
@@ -119,9 +132,13 @@ This document compiles the user requirements and instructions from `AGENTS.md` a
 | `2` | `{{ERR_ENV_UNDEFINED}}` | Target environment variables were unreadable, corrupt, or blank. |
 | `3` | `{{ERR_PATH_NOT_FOUND}}` | Physical asset disk lookup evaluation loop failed. |
 | `4` | `{{ERR_LINK_COLLISION}}` | Colliding structural link or directory target already occupied. |
+-->
 
+---
 ### Data Models & State Layouts
 <a id="a-datamodelsstatelayouts"></a>[TOC](#toc-datamodelsstatelayouts)
+
+<!-- template: data layout
 <details>
 <summary>🖥️ INI</summary>
 
@@ -133,8 +150,10 @@ This document compiles the user requirements and instructions from `AGENTS.md` a
 ```
 
 </details>
+-->
 
 ---
+
 ## 🚀 Go to...
 <a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)

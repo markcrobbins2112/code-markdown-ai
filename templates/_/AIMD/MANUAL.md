@@ -3,7 +3,7 @@ title: MANUAL
 ---
 
 <!-- # TEMPLATE: MANUAL.template.md -->
-<!-- 
+<!--
 # MANUAL
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
@@ -34,6 +34,8 @@ title: MANUAL
 - 🔹 [TERMS.md](TERMS.md)
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
+
+---
 
 <!-- TOC location -->
 ## 🔍 Table of Contents
@@ -67,39 +69,46 @@ This guide describes the structural architecture, module layout, internal algori
 
 ---
 
-<!-- 
+<!--
   INSTRUCTION: Outline the structural relationship of files and modules.
   Include raw ASCII boxes or diagrams to make the architecture immediately obvious.
 -->
 ## 🏗️ 1. Architecture Overview
 <a id="a-1architectureoverview"></a>[TOC](#toc-1architectureoverview)
-```text
- +-----------------------------------------------------------------+
 
- |                    {{Main Module Client Interface}}             |
- +-------------------------------+---------------------------------+
-                                 |
-                                 v
- +-------------------------------+---------------------------------+
+```mermaid
+graph TD
+    %% Custom Dark Theme Definition
 
- |                    {{Central Control Engine / Core}}            |
- +-------------------------------+---------------------------------+
-                                 |
-           +---------------------+---------------------+
+    %% Define Styles
+    classDef darkNode fill:#1e1e2e,stroke:#45475a,stroke-width:2px,color:#cdd6f4;
+    classDef mainNode fill:#313244,stroke:#f5e0dc,stroke-width:2px,color:#f5e0dc;
 
-           |                                           |
-           v                                           v
- +---------+---------------------+           +---------+-----------+
+    %% Define Nodes
+    Main["Main Module Client Interface"]
+    Core["Central Control Engine / Core"]
+    ModA["Module A / Hooks"]
+    ModB["Module B"]
 
- |       {{Module A / Hooks}}    |           |     {{Module B}}    |
- +-------------------------------+           +---------------------+
+    %% Apply Styles
+    class Main mainNode;
+    class Core,ModA,ModB darkNode;
+
+    %% Define Flow Connections
+    Main --> Core
+    Core --> ModA
+    Core --> ModB
+
+    %% Link Customization
+    linkStyle default stroke:#6c7086,stroke-width:2px;
+
 ```
 {{Detail the high-level operational lifecycle, stating what initiates, handles, and registers events}}
 
 ---
 
-<!-- 
-  INSTRUCTION: Document individual subsystems, class constructors, interfaces, 
+<!--
+  INSTRUCTION: Document individual subsystems, class constructors, interfaces,
   and persistent background loops that govern state transitions.
 -->
 ## 🧠 2. Core Modules & Systems
@@ -109,7 +118,7 @@ This guide describes the structural architecture, module layout, internal algori
 
 ---
 
-<!-- 
+<!--
   INSTRUCTION: Specify any underlying physical or software math calculations used.
   Represent equations cleanly in LaTeX format (e.g. $$ formula $$) with detailed variable legends.
 -->
@@ -124,7 +133,7 @@ $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}
 
 ---
 
-<!-- 
+<!--
   INSTRUCTION: Detail the operational command registry. This lists all binding combinations,
   modifier mappings, context filters, and background triggering gates.
 -->
@@ -137,8 +146,8 @@ $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}
 
 ---
 
-<!-- 
-  INSTRUCTION: Document configuration files format (.ini, .json, .env.example) 
+<!--
+  INSTRUCTION: Document configuration files format (.ini, .json, .env.example)
   and properties mapping. Highlight how to customize settings.
 -->
 ## 🔧 5. Workspace Build & Configuration
@@ -155,13 +164,19 @@ $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}
 ## 🔍 Diagnostics & Common Troubleshooting
 <a id="a-diagnosticscommontroubleshooting"></a>[TOC](#toc-diagnosticscommontroubleshooting)
 
+---
+
 ### Known Failure States & Remediations
 <a id="a-knownfailurestatesremediations"></a>[TOC](#toc-knownfailurestatesremediations)
+
+---
 
 #### 🚨 Symptom: "The environment variable '{{CORE_ROOT}}' is not defined."
 <a id="a-symptomtheenvironmentvariablecorerootisnotdefined"></a>[TOC](#toc-symptomtheenvironmentvariablecorerootisnotdefined)
 - **Root Cause:** The application was triggered before the system or user environment profile saved the location variable.
 - **Remediation:** Run a system setup terminal command to bind the path, or manually apply it via host operating system environment parameters.
+
+---
 
 #### 🚨 Symptom: Changes apply to files, but the visual interface does not update.
 <a id="a-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate"></a>[TOC](#toc-symptomchangesapplytofilesbutthevisualinterfacedoesnotupdate)
@@ -169,6 +184,7 @@ $$\text{{{Formula Output Key}}} = \text{{{Operation}}}\left(\frac{\text{{{Var 1}
 - **Remediation:** Re-trigger a shell refresh cycle or restart the host file architecture window manager.
 
 ---
+
 ## 🚀 Go to...
 <a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)

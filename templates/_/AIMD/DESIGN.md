@@ -3,13 +3,13 @@ title: DESIGN
 ---
 
 <!-- # TEMPLATE: DESIGN.template.md -->
-<!-- 
+<!--
 # DESIGN
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
-# Use this document as the single source of truth for the system's design patterns, constraints, and data flow. 
+# Use this document as the single source of truth for the system's design patterns, constraints, and data flow.
 # Do not propose code or modifications that violate the patterns, structural layouts, or database schemas defined below.
 -->
 
@@ -35,6 +35,8 @@ title: DESIGN
 - 🔹 [TESTING.md](TESTING.md)
 - 🔹 [VERSIONS.md](VERSIONS.md)
 
+---
+
 <!-- TOC location -->
 ## 🔍 Table of Contents
 <!-- Maintained by script -->
@@ -46,11 +48,16 @@ title: DESIGN
   - [📂 Core File Structure Layout](#a-corefilestructurelayout) <a id="toc-corefilestructurelayout"></a> ^toc-corefilestructurelayout
   - [🚦 Design Principles & Guardrails](#a-designprinciplesguardrails) <a id="toc-designprinciplesguardrails"></a> ^toc-designprinciplesguardrails
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+
+---
+
 ## 🗺️ System Topology & Context Map
 <a id="a-systemtopologycontextmap"></a>[TOC](#toc-systemtopologycontextmap)
 - **Architecture Style:** {{Specify pattern, e.g., Modular Monolith, MVC, Layered Service Architecture}}
 - **Primary Language Stack:** {{Specify base languages core, e.g., Node.js TypeScript, C#, AutoIt3}}
 - **Frameworks & Core Runtimes:** {{List engine bindings or frameworks, e.g., Express, SQLite, .NET Core}}
+
+---
 
 ## 💻 High-Level Components & Communication
 <a id="a-highlevelcomponentscommunication"></a>[TOC](#toc-highlevelcomponentscommunication)
@@ -64,6 +71,8 @@ title: DESIGN
 <a id="a-dataarchitectureschemarules"></a>[TOC](#toc-dataarchitectureschemarules)
 - **Storage Type:** {{Specify persistence footprint, e.g., Flat JSON datasets, INI variables, Relational schemas}}
 - **State Constraints:** {{Define hard configuration persistence parameters, e.g., Environment configuration isolation rules}}
+
+---
 
 ## 📂 Core File Structure Layout
 <a id="a-corefilestructurelayout"></a>[TOC](#toc-corefilestructurelayout)

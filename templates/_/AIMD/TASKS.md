@@ -3,14 +3,14 @@ title: TASKS
 ---
 
 <!-- # TEMPLATE: TASKS.template.md -->
-<!-- 
+<!--
 # TASKS
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
 # This file tracks immediate development tasks and feature checklists.
-# Always update this backlog at the beginning of your turn (when new chat instructions 
+# Always update this backlog at the beginning of your turn (when new chat instructions
 # are received) and mark items completed ([x]) once verified.
 -->
 
@@ -54,91 +54,130 @@ title: TASKS
     - [🔗 Bindings](#a-bindings) <a id="toc-bindings"></a> ^toc-bindings
     - [📦 Features](#a-features) <a id="toc-features"></a> ^toc-features
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
-<!-- 
+
+---
+
+<!--
   INSTRUCTION: Detail direct feature and workflow requests from the user's chat stream.
   State tasks explicitly and breakdown complex tasks into sub-bullets.
 -->
 ## 💬 Incoming tasks from chat
 <a id="a-incomingtasksfromchat"></a>[TOC](#toc-incomingtasksfromchat)
-- [x] Compile all Markdown files & templates with correct Anchor ID prefix and TOC format
-  - Format templates in `/templates/_/` and active files in `/AIMD/` to look exactly like `/xmp/SPEC.md`
-  - Ensure all anchors have `a-` and `toc-` prefixes.
-- [x] Document markdownlint and duplicate-ID serialization rules in CODE.md
-  - Add details for standard heading increments, link formats, list spacing, and unique heading serialization to prevent collisions.
+<!-- template: chat task
+- [x] {{Goal}}
+  - {{sub goal, issues}}
+-->
 
-<!-- 
+---
+
+<!--
   INSTRUCTION: Checklists of ongoing file structural, layout, or backend changes.
 -->
 ## 🔄 New Changes
 <a id="a-newchanges"></a>[TOC](#toc-newchanges)
+<!-- template: change
 - [ ] Change {{Source}} to {{Target}}
   - {{Describe what is being reorganized or cleaned up in the files}}
+-->
 
-<!-- 
-  INSTRUCTION: Specify any new application configurations, environment overrides, 
+ ---
+
+<!--
+  INSTRUCTION: Specify any new application configurations, environment overrides,
   or system values in local settings containers (.json, .ini, .env).
 -->
 ## ⚙️ New Settings
 <a id="a-newsettings"></a>[TOC](#toc-newsettings)
+<!-- template: new setting
 - [ ] {{Setting Key or Property Name}}
   - {{Value format and explanation of how it affects runtime states}}
+-->
 
-<!-- 
+---
+
+<!--
   INSTRUCTION: Tasks mapping to newly registered commands (e.g., VS Code commands, AHK actions).
 -->
 ## 🕹️ New Commands
 <a id="a-newcommands"></a>[TOC](#toc-newcommands)
+<!-- template: new command
 - [ ] Command: `{{Command ID / Name}}`
   - {{Key callback and functionality definition}}
+-->
 
-<!-- 
+---
+
+<!--
   INSTRUCTION: Tasks mapping to newly configured keystroke hotkeys or shortcuts.
 -->
 ## ⌨️ New Bindings
 <a id="a-newbindings"></a>[TOC](#toc-newbindings)
+<!-- template: new binding
 - [ ] Binding: `{{Keys Combination, e.g. Ctrl+Shift+S}}`
   - {{Callback command or action triggering mapping}}
+-->
 
-<!-- 
+<!--
   INSTRUCTION: Checklists of newly requested major feature modules.
 -->
 ## 🚀 New Features
 <a id="a-newfeatures"></a>[TOC](#toc-newfeatures)
+<!-- template: new feature
 - [ ] Feature Name: {{Feature Description}}
   - {{User-facing outcome and core sub-modules list}}
+-->
 
 ---
 
 ## 🛑 Blocked Items & Impediments
 <a id="a-blockeditemsimpediments"></a>[TOC](#toc-blockeditemsimpediments)
+<!-- template: blocked
 - **Blocked Task:** {{TASK-00X}}
   - **Reason for Block:** {{Describe the specific error, missing file, or ambiguity}}
   - **Action Required From:** `[Human]` or `{{Agent Name}}`
+-->
 
 ---
 
 ## 🗃️ Completed Backlog (Archive)
 <a id="a-completedbacklogarchive"></a>[TOC](#toc-completedbacklogarchive)
+<!-- template: completed
 - [x] **TASK-001 - Format MD templates and files with correct Anchor ID prefix and TOC** (By AI Coding Agent on 2026-07-22)
-- [x] **TASK-000 - Baseline Environment Layout Initialization** (By Agent on 2026-06-23)
+-->
+
+---
 
 ### 🛠️ Settings
 <a id="a-settings"></a>[TOC](#toc-settings)
+<!-- template: setting
 - [ ] {{Configured/Established settings reference metadata}}
+-->
+
+---
 
 ### 💻 Commands
 <a id="a-commands"></a>[TOC](#toc-commands)
+<!-- template: command
 - [ ] {{Configured/Established commands reference metadata}}
+-->
+---
 
 ### 🔗 Bindings
 <a id="a-bindings"></a>[TOC](#toc-bindings)
+<!-- template: binding
 - [ ] {{Configured/Established hotkeys reference metadata}}
+-->
+
+---
 
 ### 📦 Features
 <a id="a-features"></a>[TOC](#toc-features)
+<!-- template: feature
 - [ ] {{Configured/Established user-facing features reference metadata}}
+-->
 
 ---
+
 ## 🚀 Go to...
 <a id="a-goto"></a>[TOC](#toc-goto)
 - 🔹 [AGENTS.md](../AGENTS.md)

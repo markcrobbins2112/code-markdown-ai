@@ -54,6 +54,45 @@ title: TASKS
     - [🔗 Bindings](#a-bindings) <a id="toc-bindings"></a> ^toc-bindings
     - [📦 Features](#a-features) <a id="toc-features"></a> ^toc-features
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [TASKS](#a-tasks) <a id="toc-tasks"></a> ^toc-tasks
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [💬 Incoming tasks from chat](#a-incomingtasksfromchat) <a id="toc-incomingtasksfromchat"></a> ^toc-incomingtasksfromchat
+  - [🔄 New Changes](#a-newchanges) <a id="toc-newchanges"></a> ^toc-newchanges
+  - [⚙️ New Settings](#a-newsettings) <a id="toc-newsettings"></a> ^toc-newsettings
+  - [🕹️ New Commands](#a-newcommands) <a id="toc-newcommands"></a> ^toc-newcommands
+  - [⌨️ New Bindings](#a-newbindings) <a id="toc-newbindings"></a> ^toc-newbindings
+  - [🚀 New Features](#a-newfeatures) <a id="toc-newfeatures"></a> ^toc-newfeatures
+  - [🛑 Blocked Items & Impediments](#a-blockeditemsimpediments) <a id="toc-blockeditemsimpediments"></a> ^toc-blockeditemsimpediments
+  - [🗃️ Completed Backlog (Archive)](#a-completedbacklogarchive) <a id="toc-completedbacklogarchive"></a> ^toc-completedbacklogarchive
+    - [🛠️ Settings](#a-settings) <a id="toc-settings"></a> ^toc-settings
+    - [💻 Commands](#a-commands) <a id="toc-commands"></a> ^toc-commands
+    - [🔗 Bindings](#a-bindings) <a id="toc-bindings"></a> ^toc-bindings
+    - [📦 Features](#a-features) <a id="toc-features"></a> ^toc-features
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [TASKS](#a-tasks) <a id="toc-tasks"></a> ^toc-tasks
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [💬 Incoming tasks from chat](#a-incomingtasksfromchat) <a id="toc-incomingtasksfromchat"></a> ^toc-incomingtasksfromchat
+  - [🔄 New Changes](#a-newchanges) <a id="toc-newchanges"></a> ^toc-newchanges
+  - [⚙️ New Settings](#a-newsettings) <a id="toc-newsettings"></a> ^toc-newsettings
+  - [🕹️ New Commands](#a-newcommands) <a id="toc-newcommands"></a> ^toc-newcommands
+  - [⌨️ New Bindings](#a-newbindings) <a id="toc-newbindings"></a> ^toc-newbindings
+  - [🚀 New Features](#a-newfeatures) <a id="toc-newfeatures"></a> ^toc-newfeatures
+  - [🛑 Blocked Items & Impediments](#a-blockeditemsimpediments) <a id="toc-blockeditemsimpediments"></a> ^toc-blockeditemsimpediments
+  - [🗃️ Completed Backlog (Archive)](#a-completedbacklogarchive) <a id="toc-completedbacklogarchive"></a> ^toc-completedbacklogarchive
+    - [🛠️ Settings](#a-settings) <a id="toc-settings"></a> ^toc-settings
+    - [💻 Commands](#a-commands) <a id="toc-commands"></a> ^toc-commands
+    - [🔗 Bindings](#a-bindings) <a id="toc-bindings"></a> ^toc-bindings
+    - [📦 Features](#a-features) <a id="toc-features"></a> ^toc-features
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- Maintained by script -->
 <!-- 
   INSTRUCTION: Detail direct feature and workflow requests from the user's chat stream.
   State tasks explicitly and breakdown complex tasks into sub-bullets.

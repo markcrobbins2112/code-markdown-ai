@@ -49,6 +49,35 @@ title: TESTING
   - [🗃️ QA Validation History (Sign-Off Log)](#a-qavalidationhistorysignofflog) <a id="toc-qavalidationhistorysignofflog"></a> ^toc-qavalidationhistorysignofflog
     - [📅 [YYYY-MM-DD] - Build v{{X.X.X}}](#a-yyyymmddbuildvxxx) <a id="toc-yyyymmddbuildvxxx"></a> ^toc-yyyymmddbuildvxxx
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [TESTING](#a-testing) <a id="toc-testing"></a> ^toc-testing
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🔵 1. Setup & Environment Initializations](#a-1setupenvironmentinitializations) <a id="toc-1setupenvironmentinitializations"></a> ^toc-1setupenvironmentinitializations
+  - [🟢 2. Primary Functionality & Core Operations](#a-2primaryfunctionalitycoreoperations) <a id="toc-2primaryfunctionalitycoreoperations"></a> ^toc-2primaryfunctionalitycoreoperations
+  - [⚡ 3. Granular Property Checks & Edge Boundaries](#a-3granularpropertychecksedgeboundaries) <a id="toc-3granularpropertychecksedgeboundaries"></a> ^toc-3granularpropertychecksedgeboundaries
+  - [🕹️ 4. Layout, Rendering & States Loops](#a-4layoutrenderingstatesloops) <a id="toc-4layoutrenderingstatesloops"></a> ^toc-4layoutrenderingstatesloops
+  - [🚀 5. Advanced Integrations, Backends & Performance Checks](#a-5advancedintegrationsbackendsperformancechecks) <a id="toc-5advancedintegrationsbackendsperformancechecks"></a> ^toc-5advancedintegrationsbackendsperformancechecks
+  - [🗃️ QA Validation History (Sign-Off Log)](#a-qavalidationhistorysignofflog) <a id="toc-qavalidationhistorysignofflog"></a> ^toc-qavalidationhistorysignofflog
+    - [📅 [YYYY-MM-DD] - Build v{{X.X.X}}](#a-yyyymmddbuildvxxx) <a id="toc-yyyymmddbuildvxxx"></a> ^toc-yyyymmddbuildvxxx
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [TESTING](#a-testing) <a id="toc-testing"></a> ^toc-testing
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🔵 1. Setup & Environment Initializations](#a-1setupenvironmentinitializations) <a id="toc-1setupenvironmentinitializations"></a> ^toc-1setupenvironmentinitializations
+  - [🟢 2. Primary Functionality & Core Operations](#a-2primaryfunctionalitycoreoperations) <a id="toc-2primaryfunctionalitycoreoperations"></a> ^toc-2primaryfunctionalitycoreoperations
+  - [⚡ 3. Granular Property Checks & Edge Boundaries](#a-3granularpropertychecksedgeboundaries) <a id="toc-3granularpropertychecksedgeboundaries"></a> ^toc-3granularpropertychecksedgeboundaries
+  - [🕹️ 4. Layout, Rendering & States Loops](#a-4layoutrenderingstatesloops) <a id="toc-4layoutrenderingstatesloops"></a> ^toc-4layoutrenderingstatesloops
+  - [🚀 5. Advanced Integrations, Backends & Performance Checks](#a-5advancedintegrationsbackendsperformancechecks) <a id="toc-5advancedintegrationsbackendsperformancechecks"></a> ^toc-5advancedintegrationsbackendsperformancechecks
+  - [🗃️ QA Validation History (Sign-Off Log)](#a-qavalidationhistorysignofflog) <a id="toc-qavalidationhistorysignofflog"></a> ^toc-qavalidationhistorysignofflog
+    - [📅 [YYYY-MM-DD] - Build v{{X.X.X}}](#a-yyyymmddbuildvxxx) <a id="toc-yyyymmddbuildvxxx"></a> ^toc-yyyymmddbuildvxxx
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- Maintained by script -->
 You can use this interactive test sheet directly with VS Code / Cursor to verify that all systems in **{{Specify Program Name}}** are fully functional. Put your cursor on these checkbox lines, and mark them done!
 
 ---

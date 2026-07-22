@@ -55,6 +55,45 @@ title: LOG
   - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
     - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [LOG](#a-log) <a id="toc-log"></a> ^toc-log
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [💾 Commit Message](#a-commitmessage) <a id="toc-commitmessage"></a> ^toc-commitmessage
+  - [📝 Log Entries](#a-logentries) <a id="toc-logentries"></a> ^toc-logentries
+    - [📅 [2026-07-22T07:11:00Z]](#a-20260722t071100z) <a id="toc-20260722t071100z"></a> ^toc-20260722t071100z
+      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
+      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
+      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
+    - [📅 [2026-06-23T21:06:00Z]](#a-20260623t210600z) <a id="toc-20260623t210600z"></a> ^toc-20260623t210600z
+      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
+      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
+      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
+  - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
+    - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [LOG](#a-log) <a id="toc-log"></a> ^toc-log
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [💾 Commit Message](#a-commitmessage) <a id="toc-commitmessage"></a> ^toc-commitmessage
+  - [📝 Log Entries](#a-logentries) <a id="toc-logentries"></a> ^toc-logentries
+    - [📅 [2026-07-22T07:11:00Z]](#a-20260722t071100z) <a id="toc-20260722t071100z"></a> ^toc-20260722t071100z
+      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
+      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
+      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
+    - [📅 [2026-06-23T21:06:00Z]](#a-20260623t210600z) <a id="toc-20260623t210600z"></a> ^toc-20260623t210600z
+      - [🎯 Primary Goals & Requirements](#a-primarygoalsrequirements) <a id="toc-primarygoalsrequirements"></a> ^toc-primarygoalsrequirements
+      - [🛠️ Completed Changes in this Session](#a-completedchangesinthissession) <a id="toc-completedchangesinthissession"></a> ^toc-completedchangesinthissession
+      - [🔸 Affected Files](#a-affectedfiles) <a id="toc-affectedfiles"></a> ^toc-affectedfiles
+  - [🏛️ Permanent Decision Record Archive](#a-permanentdecisionrecordarchive) <a id="toc-permanentdecisionrecordarchive"></a> ^toc-permanentdecisionrecordarchive
+    - [🏷️ [ADR-001] - {{Architectural Decision Title / e.g., Choosing UTF-16 LE for System Configs}}](#a-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs) <a id="toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs"></a> ^toc-adr001architecturaldecisiontitleegchoosingutf16leforsystemconfigs
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- Maintained by script -->
 <!--
   INSTRUCTION FOR THE AI:
   Always maintain a clean, copyable commit message here summarizing the work from the active turn.

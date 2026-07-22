@@ -56,6 +56,51 @@ title: AGENTS
   - [📦 Build](#a-build) <a id="toc-build"></a> ^toc-build
   - [🎨 Code Styling and Preferences](#a-codestylingandpreferences) <a id="toc-codestylingandpreferences"></a> ^toc-codestylingandpreferences
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [AGENTS](#a-agents) <a id="toc-agents"></a> ^toc-agents
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [💻 Application](#a-application) <a id="toc-application"></a> ^toc-application
+  - [⚙️ Platform](#a-platform) <a id="toc-platform"></a> ^toc-platform
+  - [👥 Core Agent Roster & Personas](#a-coreagentrosterpersonas) <a id="toc-coreagentrosterpersonas"></a> ^toc-coreagentrosterpersonas
+    - [1. {{Agent Role Name / e.g., Lead Architect}}](#a-1agentrolenameegleadarchitect) <a id="toc-1agentrolenameegleadarchitect"></a> ^toc-1agentrolenameegleadarchitect
+    - [2. {{Agent Role Name / e.g., Quality Assurance Bot}}](#a-2agentrolenameegqualityassurancebot) <a id="toc-2agentrolenameegqualityassurancebot"></a> ^toc-2agentrolenameegqualityassurancebot
+  - [🛠️ Global Execution Rules & Governance](#a-globalexecutionrulesgovernance) <a id="toc-globalexecutionrulesgovernance"></a> ^toc-globalexecutionrulesgovernance
+  - [🚫 File Restrictions](#a-filerestrictions) <a id="toc-filerestrictions"></a> ^toc-filerestrictions
+    - [Do NOT alter Files](#a-donotalterfiles) <a id="toc-donotalterfiles"></a> ^toc-donotalterfiles
+    - [Inline Tasks](#a-inlinetasks) <a id="toc-inlinetasks"></a> ^toc-inlinetasks
+  - [📂 Project Context](#a-projectcontext) <a id="toc-projectcontext"></a> ^toc-projectcontext
+  - [🚦 Interaction Rules & Handoff Protocols](#a-interactionruleshandoffprotocols) <a id="toc-interactionruleshandoffprotocols"></a> ^toc-interactionruleshandoffprotocols
+    - [Multi-Agent Communication Style](#a-multiagentcommunicationstyle) <a id="toc-multiagentcommunicationstyle"></a> ^toc-multiagentcommunicationstyle
+  - [🏗️ Verification and Architecture Anchors](#a-verificationandarchitectureanchors) <a id="toc-verificationandarchitectureanchors"></a> ^toc-verificationandarchitectureanchors
+  - [📦 Build](#a-build) <a id="toc-build"></a> ^toc-build
+  - [🎨 Code Styling and Preferences](#a-codestylingandpreferences) <a id="toc-codestylingandpreferences"></a> ^toc-codestylingandpreferences
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [AGENTS](#a-agents) <a id="toc-agents"></a> ^toc-agents
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [💻 Application](#a-application) <a id="toc-application"></a> ^toc-application
+  - [⚙️ Platform](#a-platform) <a id="toc-platform"></a> ^toc-platform
+  - [👥 Core Agent Roster & Personas](#a-coreagentrosterpersonas) <a id="toc-coreagentrosterpersonas"></a> ^toc-coreagentrosterpersonas
+    - [1. {{Agent Role Name / e.g., Lead Architect}}](#a-1agentrolenameegleadarchitect) <a id="toc-1agentrolenameegleadarchitect"></a> ^toc-1agentrolenameegleadarchitect
+    - [2. {{Agent Role Name / e.g., Quality Assurance Bot}}](#a-2agentrolenameegqualityassurancebot) <a id="toc-2agentrolenameegqualityassurancebot"></a> ^toc-2agentrolenameegqualityassurancebot
+  - [🛠️ Global Execution Rules & Governance](#a-globalexecutionrulesgovernance) <a id="toc-globalexecutionrulesgovernance"></a> ^toc-globalexecutionrulesgovernance
+  - [🚫 File Restrictions](#a-filerestrictions) <a id="toc-filerestrictions"></a> ^toc-filerestrictions
+    - [Do NOT alter Files](#a-donotalterfiles) <a id="toc-donotalterfiles"></a> ^toc-donotalterfiles
+    - [Inline Tasks](#a-inlinetasks) <a id="toc-inlinetasks"></a> ^toc-inlinetasks
+  - [📂 Project Context](#a-projectcontext) <a id="toc-projectcontext"></a> ^toc-projectcontext
+  - [🚦 Interaction Rules & Handoff Protocols](#a-interactionruleshandoffprotocols) <a id="toc-interactionruleshandoffprotocols"></a> ^toc-interactionruleshandoffprotocols
+    - [Multi-Agent Communication Style](#a-multiagentcommunicationstyle) <a id="toc-multiagentcommunicationstyle"></a> ^toc-multiagentcommunicationstyle
+  - [🏗️ Verification and Architecture Anchors](#a-verificationandarchitectureanchors) <a id="toc-verificationandarchitectureanchors"></a> ^toc-verificationandarchitectureanchors
+  - [📦 Build](#a-build) <a id="toc-build"></a> ^toc-build
+  - [🎨 Code Styling and Preferences](#a-codestylingandpreferences) <a id="toc-codestylingandpreferences"></a> ^toc-codestylingandpreferences
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- Maintained by script -->
 <!-- 
   INSTRUCTION: Specify the core objective / purpose of the application.
   Provide a concise 1-2 sentence description of what system is being built.

@@ -47,6 +47,33 @@ title: ARCHIVE
   - [📑 Obsolete Specifications & Scrapped Ideas](#a-obsoletespecificationsscrappedideas) <a id="toc-obsoletespecificationsscrappedideas"></a> ^toc-obsoletespecificationsscrappedideas
     - [💡 {{Scrapped Concept / e.g., Auto-Generating Symbolic Links Instead of Junctions}}](#a-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions) <a id="toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions"></a> ^toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions
   - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [ARCHIVE](#a-archive) <a id="toc-archive"></a> ^toc-archive
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🚪 Retired Features & Components](#a-retiredfeaturescomponents) <a id="toc-retiredfeaturescomponents"></a> ^toc-retiredfeaturescomponents
+    - [❌ {{Component Name / e.g., Legacy Tagging Logic}}](#a-componentnameeglegacytagginglogic) <a id="toc-componentnameeglegacytagginglogic"></a> ^toc-componentnameeglegacytagginglogic
+  - [💾 Legacy Code Snippets & Discarded Scripts](#a-legacycodesnippetsdiscardedscripts) <a id="toc-legacycodesnippetsdiscardedscripts"></a> ^toc-legacycodesnippetsdiscardedscripts
+    - [📜 {{Legacy Structural Layout Target / e.g., Old Shell Extension Registry Pattern}}](#a-legacystructurallayouttargetegoldshellextensionregistrypattern) <a id="toc-legacystructurallayouttargetegoldshellextensionregistrypattern"></a> ^toc-legacystructurallayouttargetegoldshellextensionregistrypattern
+  - [📑 Obsolete Specifications & Scrapped Ideas](#a-obsoletespecificationsscrappedideas) <a id="toc-obsoletespecificationsscrappedideas"></a> ^toc-obsoletespecificationsscrappedideas
+    - [💡 {{Scrapped Concept / e.g., Auto-Generating Symbolic Links Instead of Junctions}}](#a-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions) <a id="toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions"></a> ^toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+- [ARCHIVE](#a-archive) <a id="toc-archive"></a> ^toc-archive
+  - [📑 AI Primary Files](#a-aiprimaryfiles) <a id="toc-aiprimaryfiles"></a> ^toc-aiprimaryfiles
+  - [🚪 Retired Features & Components](#a-retiredfeaturescomponents) <a id="toc-retiredfeaturescomponents"></a> ^toc-retiredfeaturescomponents
+    - [❌ {{Component Name / e.g., Legacy Tagging Logic}}](#a-componentnameeglegacytagginglogic) <a id="toc-componentnameeglegacytagginglogic"></a> ^toc-componentnameeglegacytagginglogic
+  - [💾 Legacy Code Snippets & Discarded Scripts](#a-legacycodesnippetsdiscardedscripts) <a id="toc-legacycodesnippetsdiscardedscripts"></a> ^toc-legacycodesnippetsdiscardedscripts
+    - [📜 {{Legacy Structural Layout Target / e.g., Old Shell Extension Registry Pattern}}](#a-legacystructurallayouttargetegoldshellextensionregistrypattern) <a id="toc-legacystructurallayouttargetegoldshellextensionregistrypattern"></a> ^toc-legacystructurallayouttargetegoldshellextensionregistrypattern
+  - [📑 Obsolete Specifications & Scrapped Ideas](#a-obsoletespecificationsscrappedideas) <a id="toc-obsoletespecificationsscrappedideas"></a> ^toc-obsoletespecificationsscrappedideas
+    - [💡 {{Scrapped Concept / e.g., Auto-Generating Symbolic Links Instead of Junctions}}](#a-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions) <a id="toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions"></a> ^toc-scrappedconceptegautogeneratingsymboliclinksinsteadofjunctions
+  - [🚀 Go to...](#a-goto) <a id="toc-goto"></a> ^toc-goto
+<!-- Maintained by script -->
+<!-- Maintained by script -->
 ## 🚪 Retired Features & Components
 <a id="a-retiredfeaturescomponents"></a>[TOC](#toc-retiredfeaturescomponents)
 

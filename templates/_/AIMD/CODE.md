@@ -3,13 +3,13 @@ title: CODE
 ---
 
 <!-- # TEMPLATE: CODE.template.md -->
-<!--
+<!-- 
 # CODE
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
-# This file governs programming guidelines, syntax conventions, indentation (tabs vs spaces),
+# This file governs programming guidelines, syntax conventions, indentation (tabs vs spaces), 
 # ordering, and regions formatting. Every single code file must adhere strictly to these rules!
 -->
 
@@ -56,16 +56,21 @@ title: CODE
 - Use dashes (`-`) instead of asterisks (`*`) for Bullet list items.
 - Maintain UPPERCASE.md documents cleanly with alphabetical features lists, updated logs, and checked backlogs.
 - **TOC and Section Linking Format**:
-  Use the following structure for table of contents and matching heading sections:
+  All headers must use the explicit anchor ID format prefixed with `a-` and `toc-` respectively. Below each header, insert the matching TOC locator:
   ```markdown
-  ## section 1
-  Section 1 content
-  - Section 1 more content
-
-  ## section 2
-  Section 2 content
-  - Section 2 more content
+  ## My Header
+  <a id="a-myheader"></a>[TOC](#toc-myheader)
   ```
+  And in the Table of Contents, each item must be formatted exactly as:
+  ```markdown
+  - [My Header](#a-myheader) <a id="toc-myheader"></a> ^toc-myheader
+  ```
+- **TOC Indentation & Nesting Rules**:
+  TOC bullet list items must be hierarchically indented according to their heading level:
+  - Establish a 0-indent baseline using the minimum heading level in the document (usually `##`).
+  - Indent sub-headers by exactly 2 spaces per nesting level (e.g., `  - [Sub Heading](#a-subheading)...` for `### Sub Heading`).
+- **No Leftover/Redundant Anchors**:
+  Always ensure there is only a single `<!-- TOC location -->` marker block and eliminate legacy forms like `[TOC](#table-of-contents)`.
 - **Code Block Fences inside Details**:
   Fenced code blocks inside `<details>` elements must specify a language identifier and be surrounded by blank lines:
   ```markdown
@@ -116,8 +121,8 @@ title: CODE
 
 ---
 
-<!--
-  INSTRUCTION: Specify standard regions delimiters (#region / #endregion)
+<!-- 
+  INSTRUCTION: Specify standard regions delimiters (#region / #endregion) 
   and naming rules to group structures systematically.
 -->
 ## 📂 Regions Division Style

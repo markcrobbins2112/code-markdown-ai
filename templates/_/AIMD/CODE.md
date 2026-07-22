@@ -3,13 +3,13 @@ title: CODE
 ---
 
 <!-- # TEMPLATE: CODE.template.md -->
-<!-- 
+<!--
 # CODE
 # Any text bounded by double curly braces {{like this}} is a placeholder for you to fill out.
 # Replace those placeholders with real paths, rules, and project constraints.
 #
 # INSTRUCTIONS FOR THE AI AGENT:
-# This file governs programming guidelines, syntax conventions, indentation (tabs vs spaces), 
+# This file governs programming guidelines, syntax conventions, indentation (tabs vs spaces),
 # ordering, and regions formatting. Every single code file must adhere strictly to these rules!
 -->
 
@@ -116,8 +116,8 @@ title: CODE
 
 ---
 
-<!-- 
-  INSTRUCTION: Specify standard regions delimiters (#region / #endregion) 
+<!--
+  INSTRUCTION: Specify standard regions delimiters (#region / #endregion)
   and naming rules to group structures systematically.
 -->
 ## 📂 Regions Division Style

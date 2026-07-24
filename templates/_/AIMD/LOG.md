@@ -38,12 +38,6 @@ Keep the very latest entry at the top of the "Log Entries" section.
 
 ---
 
-<!-- TOC location -->
-## 🔍 Table of Contents
-<!-- Maintained by script -->
-
----
-
 ## 💾 Commit Message
 <!--
 Always maintain a clean, copyable commit message here summarizing the work from the active turn.
@@ -58,6 +52,15 @@ follow Conventional Commits styling (e.g., feat:, fix:, chore:, docs:, refactor:
 - {{Another key bullet point}}
 - {{Details about files adjusted}}
 ```
+
+---
+
+<!-- TOC location -->
+## 🔍 Table of Contents
+<!-- Maintained by script -->
+
+---
+
 
 ## 📝 Log Entries
 
